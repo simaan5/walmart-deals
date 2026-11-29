@@ -1,4 +1,4 @@
-# SnagDaily Instagram kit — Nov 28, 2026
+# SnagDaily Instagram kit — Nov 29, 2026
 
 ## POST 📌 — pinned1_post.png
 
@@ -36,11 +36,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🔥 Today's steal — Shoe Laces 63 L Kevlar BLACK is just $11.99 (was $26.99 per Walmart)! That's 55% OFF — you save $15.00. 💰
+🔥 Today's steal — Skullcandy Icon® ANC XT Wireless on-Ear Headphones Primer is just $49.99 (was $99.00 per Walmart)! That's 49% OFF — you save $49.01. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #1 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds
 
 ---
 
@@ -60,11 +60,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🚨 Hot markdown alert — Wonder Nation Baby Gender Neutral Layette Gift Set 4-Piece Sizes Newborn-9 Months is just $8.00 (was $14.98 per Walmart)! That's 46% OFF — you save $6.98. 💰
+🚨 Hot markdown alert — Beauty Gifts Women s Scuff Slipper 3-Piece Foot-Care Gift Set Slip-Resistant Medium Wide Pink is just $12.43 (was $22.99 per Walmart)! That's 45% OFF — you save $10.56. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #3 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
 
 ---
 
@@ -72,11 +72,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-👀 Worth a serious look — Yankee Candle 22 oz Original Large Jar Scented Candle Golden Honey Yellow is just $19.97 (was $36.99 per Walmart)! That's 46% OFF — you save $17.02. 💰
+👀 Worth a serious look — Men s 26764 Bolt Quartz Chronograph Black Dial Watch is just $122.38 (was $218.00 per Walmart)! That's 43% OFF — you save $95.62. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #4 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
 
 ---
 
@@ -84,11 +84,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-💸 Deal of the day — HighTech Mega GlideKick 3-Wheel Foldable Scooter With Lightup Wheels & Extendable T-Bar - Pink is just $51.99 (was $86.99 per Walmart)! That's 40% OFF — you save $35.00. 💰
+💸 Deal of the day — Mementos USA Custom Women s Class Ring Sterling Silver for High School-Petite Flower-Rose Gold is just $119.97 (was $209.99 per Walmart)! That's 42% OFF — you save $90.02. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #5 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -96,11 +96,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🔥 Today's steal — TORCHSTAR 8W Dimmable PAR20 LED Spot Light Bulbs for Recessed Track Lighting 50W Equivalent Damp Location Available 4000K Cool White E26 Medium Screw Base UL & Energy Star Listed Pack of 4 is just $14.99 (was $24.30 per Walmart)! That's 38% OFF — you save $9.31. 💰
+🔥 Today's steal — HighTech Mega GlideKick 3-Wheel Foldable Scooter With Lightup Wheels & Extendable T-Bar - Pink is just $51.99 (was $86.99 per Walmart)! That's 40% OFF — you save $35.00. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #6 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
 
 ---
 
@@ -108,11 +108,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-✅ Price-checked find — Fit for Me by Fruit of the Loom Women s Plus Size Cotton Brief Underwear 6-Pack is just $14.98 (was $22.98 per Walmart)! That's 34% OFF — you save $8.00. 💰
+✅ Price-checked find — Homy Casa 56 Rolling Kitchen Island with Wood Top Storage Cabinet 3 Drawers Towel Racks White is just $156.75 (was $259.99 per Walmart)! That's 39% OFF — you save $103.24. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #7 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
 
 ---
 
@@ -120,11 +120,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🔥 STEAL ALERT 🤯 My Texas House Green Floral Faux Fur Washable Indoor Area Rug 7 6 x 10 dropped to $160.00 (was $199.97 per Walmart) — 20% OFF!
+🔥 STEAL ALERT 🤯 Wine Red Women s Cozy Bowtie Flat Spa Slide Slippers Comfy Open Toe All Season Slip On House Shoes Sandals dropped to $19.99 (was $24.99 per Walmart) — 20% OFF!
 
 Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok #reels #reelsinstagram #dealreels #instareels
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram #dealreels #instareels
 
 ---
 
@@ -132,11 +132,11 @@ Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-✅ PRICE CHECKED 🤯 Yankee Candle 22 oz Original Large Jar Scented Candle Pear Blossom And Sweet Hyacinth Pink dropped to $19.97 (was $34.01 per Walmart) — 41% OFF!
+✅ PRICE CHECKED 🤯 Easton E310D Baseball Player Duffle | Green dropped to $26.04 (was $49.99 per Walmart) — 47% OFF!
 
 Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok #reels #reelsinstagram #dealreels #instareels
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement #reels #reelsinstagram #dealreels #instareels
 
 ---
 
@@ -144,11 +144,11 @@ Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🚨 PRICE DROP 🤯 Superior Zuri Blackout Curtains Grommet Header Set of 2 42 X 84 Ivory dropped to $25.88 (was $76.50 per Walmart) — 66% OFF!
+🚨 PRICE DROP 🤯 Touched by Nature Infant Girl Organic Cotton Sleep and Play Garden Floral 6-Piece 0-3 Months dropped to $41.98 (was $56.99 per Walmart) — 26% OFF!
 
 Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok #reels #reelsinstagram #dealreels #instareels
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd #reels #reelsinstagram #dealreels #instareels
 
 ---
 
@@ -156,11 +156,11 @@ Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-👀 Don't sleep on this 🤯 Mainstays Farmhouse Faux Sisal Olefin Red Border Indoor Area Rug 5 x 7 dropped to $43.90 (was $65.00 per Walmart) — 32% OFF!
+👀 Don't sleep on this 🤯 Little Tikes Cape Cottage Pretend Playhouse with Working Door Toddlers Ages 2+ Blue dropped to $94.00 (was $139.00 per Walmart) — 32% OFF!
 
 Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok #reels #reelsinstagram #dealreels #instareels
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts #reels #reelsinstagram #dealreels #instareels
 
 ---
 
@@ -168,8 +168,8 @@ Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-My Texas House Green Floral Faux Fur Washable Indoor Area Rug 7 6 x 10 — $160.00 (was $199.97 per Walmart), 20% off. It's #8 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #home
+Wine Red Women s Cozy Bowtie Flat Spa Slide Slippers Comfy Open Toe All Season Slip On House Shoes Sandals — $19.99 (was $24.99 per Walmart), 20% off. It's #8 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
+#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #shoes
 
 ---
 
@@ -177,8 +177,8 @@ My Texas House Green Floral Faux Fur Washable Indoor Area Rug 7 6 x 10 — $160.
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-Yankee Candle 22 oz Original Large Jar Scented Candle Pear Blossom And Sweet Hyacinth Pink — $19.97 (was $34.01 per Walmart), 41% off. It's #9 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #home
+Easton E310D Baseball Player Duffle | Green — $26.04 (was $49.99 per Walmart), 47% off. It's #9 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
+#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #tools
 
 ---
 
@@ -186,8 +186,8 @@ Yankee Candle 22 oz Original Large Jar Scented Candle Pear Blossom And Sweet Hya
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-Superior Zuri Blackout Curtains Grommet Header Set of 2 42 X 84 Ivory — $25.88 (was $76.50 per Walmart), 66% off. It's #10 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #home
+Touched by Nature Infant Girl Organic Cotton Sleep and Play Garden Floral 6-Piece 0-3 Months — $41.98 (was $56.99 per Walmart), 26% off. It's #10 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
+#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #apparel
 
 ---
 
@@ -195,8 +195,8 @@ Superior Zuri Blackout Curtains Grommet Header Set of 2 42 X 84 Ivory — $25.88
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-Mainstays Farmhouse Faux Sisal Olefin Red Border Indoor Area Rug 5 x 7 — $43.90 (was $65.00 per Walmart), 32% off. It's #11 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #home
+Little Tikes Cape Cottage Pretend Playhouse with Working Door Toddlers Ages 2+ Blue — $94.00 (was $139.00 per Walmart), 32% off. It's #11 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
+#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #toys
 
 ---
 
@@ -208,11 +208,11 @@ Mainstays Farmhouse Faux Sisal Olefin Red Border Indoor Area Rug 5 x 7 — $43.9
 
 🔥 Today's Top 5 — swipe through, save for later 📌
 
-1. Shoe Laces 63 L Kevlar BLACK — $11.99 (55% off)
+1. Skullcandy Icon® ANC XT Wireless on-Ear Headphones Primer — $49.99 (49% off)
 2. SaluSpa® Madrid Smart AirJet Outdoor Round Inflatable Hot Tu — $398.00 (46% off)
-3. Wonder Nation Baby Gender Neutral Layette Gift Set 4-Piece S — $8.00 (46% off)
-4. Yankee Candle 22 oz Original Large Jar Scented Candle Golden — $19.97 (46% off)
-5. HighTech Mega GlideKick 3-Wheel Foldable Scooter With Lightu — $51.99 (40% off)
+3. Beauty Gifts Women s Scuff Slipper 3-Piece Foot-Care Gift Se — $12.43 (45% off)
+4. Men s 26764 Bolt Quartz Chronograph Black Dial Watch — $122.38 (43% off)
+5. Mementos USA Custom Women s Class Ring Sterling Silver for H — $119.97 (42% off)
 
 Every link → snagdaily.com/today (🔗 in bio) — numbers match the list. 💬 Comment a number and we'll DM that link!
 .
@@ -222,12 +222,12 @@ Every link → snagdaily.com/today (🔗 in bio) — numbers match the list. �
 
 ## REEL 5 — reel_5.png
 
-🔥 TODAY'S TOP DEALS — up to 66% OFF at Walmart! Which one are you grabbing? 👇
+🔥 TODAY'S TOP DEALS — up to 49% OFF at Walmart! Which one are you grabbing? 👇
 
-1. Shoe Laces 63 L Kevlar BLACK — $11.99
+1. Skullcandy Icon® ANC XT Wireless on-Ear Head — $49.99
 2. SaluSpa® Madrid Smart AirJet Outdoor Round I — $398.00
-3. Wonder Nation Baby Gender Neutral Layette Gi — $8.00
-4. Yankee Candle 22 oz Original Large Jar Scent — $19.97
+3. Beauty Gifts Women s Scuff Slipper 3-Piece F — $12.43
+4. Men s 26764 Bolt Quartz Chronograph Black Di — $122.38
 
 🔗 All of today's deals are in my bio → @snagdailydeals
 

@@ -1,4 +1,4 @@
-# SnagDaily Instagram kit — Dec 1, 2026
+# SnagDaily Instagram kit — Dec 2, 2026
 
 ## POST 📌 — pinned1_post.png
 
@@ -36,11 +36,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🔥 Today's steal — Drake Waterfowl Buckshot Eqwader 1600 Neoprene Wader 3.0 is just $136.46 (was $272.93 per Walmart)! That's 50% OFF — you save $136.47. 💰
+🔥 Today's steal — Novilla Snowfall 10 inch King Size Mattress in a Box Hybrid Medium Support Mattresses Pocket Spring and CertiPUR-US Pressure Relief & Motion Isolation is just $178.00 (was $442.99 per Walmart)! That's 59% OFF — you save $264.99. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #1 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
 
 ---
 
@@ -48,11 +48,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-✅ Price-checked find — Invicta Men s 0073 Pro Diver Quartz Chronograph Blue Dial Watch is just $41.59 (was $69.79 per Walmart)! That's 40% OFF — you save $28.20. 💰
+✅ Price-checked find — Drake Waterfowl Buckshot Eqwader 1600 Neoprene Wader 3.0 is just $136.46 (was $272.93 per Walmart)! That's 50% OFF — you save $136.47. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #2 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
 
 ---
 
@@ -60,11 +60,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🚨 Hot markdown alert — TYMO RING Hair Straightener Brush Anti-Scald Ceramic Heated Straightening Flat Iron Comb Frizz Control & Smooth Shine Dual Voltage Black with Travel Bag is just $39.97 (was $59.99 per Walmart)! That's 33% OFF — you save $20.02. 💰
+🚨 Hot markdown alert — Real Littles Collectible Micro Disney Bags with 6 Surprises Inside! Colors and Styles Vary Ages 6+ is just $8.27 (was $16.54 per Walmart)! That's 50% OFF — you save $8.27. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #3 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
 
 ---
 
@@ -72,11 +72,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-👀 Worth a serious look — Double Coin RT600 10.00R22.5 141/139L G Commercial Tire is just $347.06 (was $508.32 per Walmart)! That's 31% OFF — you save $161.26. 💰
+👀 Worth a serious look — Morgan & Paige 1/2 CT TW Lab Grown Diamond Earrings in Platinum over Sterling Silver Adult Female is just $299.98 (was $579.00 per Walmart)! That's 48% OFF — you save $279.02. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #4 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -84,11 +84,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-💸 Deal of the day — Better Homes & Gardens Gel Comfort Kayla Collection Rich Black 20 x 32 Anti-Fatigue Kitchen Mat is just $20.89 (was $27.37 per Walmart)! That's 23% OFF — you save $6.48. 💰
+💸 Deal of the day — KurlsPlus Paddle Comb Rose is just $17.29 (was $21.99 per Walmart)! That's 21% OFF — you save $4.70. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #5 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
 
 ---
 
@@ -96,11 +96,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🔥 Today's steal — LEGO Marvel Iron Man and His Awesome Friends Loki vs Team Iron Man - Building Toy for Boys & Girls Ages 4+ - Preschool Toy for Marvel Fans - Super Hero Figures - Gift for Birthdays - 11211 is just $38.99 (was $49.99 per Walmart)! That's 22% OFF — you save $11.00. 💰
+🔥 Today's steal — Men s 26764 Bolt Quartz Chronograph Black Dial Watch is just $122.38 (was $218.00 per Walmart)! That's 43% OFF — you save $95.62. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #6 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
 
 ---
 
@@ -108,11 +108,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-✅ Price-checked find — Keter Vertical 4x2 ft. Outdoor Storage Shed Weatherproof Lockable Double Doors Ashwood is just $299.00 (was $399.99 per Walmart)! That's 25% OFF — you save $100.99. 💰
+✅ Price-checked find — Rocky Men s FQ0008723 Hiking Boot is just $86.99 (was $144.99 per Walmart)! That's 40% OFF — you save $58.00. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #7 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -120,11 +120,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🔥 STEAL ALERT 🤯 KurlsPlus Paddle Comb Rose dropped to $12.10 (was $21.99 per Walmart) — 45% OFF!
+🔥 STEAL ALERT 🤯 Double Coin RT600 10.00R22.5 141/139L G Commercial Tire dropped to $347.06 (was $508.32 per Walmart) — 31% OFF!
 
 Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds #reels #reelsinstagram #dealreels #instareels
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing #reels #reelsinstagram #dealreels #instareels
 
 ---
 
@@ -132,11 +132,11 @@ Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-✅ PRICE CHECKED 🤯 Rein BKN0006R CV Joint Boot Kit Fits select: 1985-1986 VOLKSWAGEN GOLF 1987 VOLKSWAGEN GTI dropped to $25.59 (was $37.08 per Walmart) — 31% OFF!
+✅ PRICE CHECKED 🤯 Better Homes & Gardens Homestead Plaid 3-piece Comforter Set Green Full/Queen dropped to $34.16 (was $64.00 per Walmart) — 46% OFF!
 
 Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing #reels #reelsinstagram #dealreels #instareels
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok #reels #reelsinstagram #dealreels #instareels
 
 ---
 
@@ -144,7 +144,7 @@ Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🚨 PRICE DROP 🤯 Brinks 44mm Laminated Steel Padlock with 2in Boron Shackle 2 pack dropped to $18.46 (was $34.00 per Walmart) — 45% OFF!
+🚨 PRICE DROP 🤯 Keter Vertical 4x2 ft. Outdoor Storage Shed Weatherproof Lockable Double Doors Ashwood dropped to $299.00 (was $399.99 per Walmart) — 25% OFF!
 
 Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
 .
@@ -156,11 +156,11 @@ Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-👀 Don't sleep on this 🤯 TYR Silicone Swim Cap for Men and Women – Wrinkle-Free Durable & Tear Resistant Low Drag Training & Competition Cap Black dropped to $11.76 (was $17.50 per Walmart) — 32% OFF!
+👀 Don't sleep on this 🤯 LEGO Marvel Iron Man and His Awesome Friends Loki vs Team Iron Man - Building Toy for Boys & Girls Ages 4+ - Preschool Toy for Marvel Fans - Super Hero Figures - Gift for Birthdays - 11211 dropped to $38.99 (was $49.99 per Walmart) — 22% OFF!
 
 Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement #reels #reelsinstagram #dealreels #instareels
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts #reels #reelsinstagram #dealreels #instareels
 
 ---
 
@@ -168,8 +168,8 @@ Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-KurlsPlus Paddle Comb Rose — $12.10 (was $21.99 per Walmart), 45% off. It's #8 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #beauty
+Double Coin RT600 10.00R22.5 141/139L G Commercial Tire — $347.06 (was $508.32 per Walmart), 31% off. It's #8 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
+#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #automotive
 
 ---
 
@@ -177,8 +177,8 @@ KurlsPlus Paddle Comb Rose — $12.10 (was $21.99 per Walmart), 45% off. It's #8
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-Rein BKN0006R CV Joint Boot Kit Fits select: 1985-1986 VOLKSWAGEN GOLF 1987 VOLKSWAGEN GTI — $25.59 (was $37.08 per Walmart), 31% off. It's #9 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #automotive
+Better Homes & Gardens Homestead Plaid 3-piece Comforter Set Green Full/Queen — $34.16 (was $64.00 per Walmart), 46% off. It's #9 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
+#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #home
 
 ---
 
@@ -186,7 +186,7 @@ Rein BKN0006R CV Joint Boot Kit Fits select: 1985-1986 VOLKSWAGEN GOLF 1987 VOLK
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-Brinks 44mm Laminated Steel Padlock with 2in Boron Shackle 2 pack — $18.46 (was $34.00 per Walmart), 45% off. It's #10 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
+Keter Vertical 4x2 ft. Outdoor Storage Shed Weatherproof Lockable Double Doors Ashwood — $299.00 (was $399.99 per Walmart), 25% off. It's #10 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
 #walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #tools
 
 ---
@@ -195,8 +195,8 @@ Brinks 44mm Laminated Steel Padlock with 2in Boron Shackle 2 pack — $18.46 (wa
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-TYR Silicone Swim Cap for Men and Women – Wrinkle-Free Durable & Tear Resistant Low Drag Training & Competition Cap Black — $11.76 (was $17.50 per Walmart), 32% off. It's #11 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #tools
+LEGO Marvel Iron Man and His Awesome Friends Loki vs Team Iron Man - Building Toy for Boys & Girls Ages 4+ - Preschool Toy for Marvel Fans - Super Hero Figures - Gift for Birthdays - 11211 — $38.99 (was $49.99 per Walmart), 22% off. It's #11 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
+#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #toys
 
 ---
 
@@ -208,11 +208,11 @@ TYR Silicone Swim Cap for Men and Women – Wrinkle-Free Durable & Tear Resistan
 
 🔥 Today's Top 5 — swipe through, save for later 📌
 
-1. Drake Waterfowl Buckshot Eqwader 1600 Neoprene Wader 3.0 — $136.46 (50% off)
-2. Invicta Men s 0073 Pro Diver Quartz Chronograph Blue Dial Wa — $41.59 (40% off)
-3. TYMO RING Hair Straightener Brush Anti-Scald Ceramic Heated  — $39.97 (33% off)
-4. Double Coin RT600 10.00R22.5 141/139L G Commercial Tire — $347.06 (31% off)
-5. Better Homes & Gardens Gel Comfort Kayla Collection Rich Bla — $20.89 (23% off)
+1. Novilla Snowfall 10 inch King Size Mattress in a Box Hybrid  — $178.00 (59% off)
+2. Drake Waterfowl Buckshot Eqwader 1600 Neoprene Wader 3.0 — $136.46 (50% off)
+3. Real Littles Collectible Micro Disney Bags with 6 Surprises  — $8.27 (50% off)
+4. Morgan & Paige 1/2 CT TW Lab Grown Diamond Earrings in Plati — $299.98 (48% off)
+5. KurlsPlus Paddle Comb Rose — $17.29 (21% off)
 
 Every link → snagdaily.com/today (🔗 in bio) — numbers match the list. 💬 Comment a number and we'll DM that link!
 .
@@ -222,12 +222,12 @@ Every link → snagdaily.com/today (🔗 in bio) — numbers match the list. �
 
 ## REEL 5 — reel_5.png
 
-🔥 TODAY'S TOP DEALS — up to 50% OFF at Walmart! Which one are you grabbing? 👇
+🔥 TODAY'S TOP DEALS — up to 59% OFF at Walmart! Which one are you grabbing? 👇
 
-1. Drake Waterfowl Buckshot Eqwader 1600 Neopre — $136.46
-2. Invicta Men s 0073 Pro Diver Quartz Chronogr — $41.59
-3. TYMO RING Hair Straightener Brush Anti-Scald — $39.97
-4. Double Coin RT600 10.00R22.5 141/139L G Comm — $347.06
+1. Novilla Snowfall 10 inch King Size Mattress  — $178.00
+2. Drake Waterfowl Buckshot Eqwader 1600 Neopre — $136.46
+3. Real Littles Collectible Micro Disney Bags w — $8.27
+4. Morgan & Paige 1/2 CT TW Lab Grown Diamond E — $299.98
 
 🔗 All of today's deals are in my bio → @snagdailydeals
 

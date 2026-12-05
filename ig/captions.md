@@ -1,4 +1,4 @@
-# SnagDaily Instagram kit — Dec 3, 2026
+# SnagDaily Instagram kit — Dec 5, 2026
 
 ## POST 📌 — pinned1_post.png
 
@@ -36,11 +36,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🔥 Today's steal — Drake Waterfowl Buckshot Eqwader 1600 Neoprene Wader 3.0 is just $136.46 (was $272.93 per Walmart)! That's 50% OFF — you save $136.47. 💰
+🔥 Today's steal — Luvable Friends Infant Girl Newborn and Baby Terry Socks Ballet 16-Piece 0-6 Months is just $20.18 (was $38.99 per Walmart)! That's 48% OFF — you save $18.81. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #1 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
 
 ---
 
@@ -48,11 +48,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-✅ Price-checked find — KurlsPlus Paddle Comb Rose is just $17.29 (was $21.99 per Walmart)! That's 21% OFF — you save $4.70. 💰
+✅ Price-checked find — (2 pack) Thyme & Table 2-Piece Jumbo Pop-Out Ice Tray Set is just $10.88 (was $15.06 per Walmart)! That's 27% OFF — you save $4.18. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #2 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
 
 ---
 
@@ -60,11 +60,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🚨 Hot markdown alert — Luvable Friends Unisex Baby Newborn and Baby Socks Set White 12-Piece 0-6 Months is just $15.99 (was $26.99 per Walmart)! That's 40% OFF — you save $11.00. 💰
+🚨 Hot markdown alert — Hudson Baby Kids and Adult Water Shoes for Sports Yoga Beach and Outdoors Sea Turtle 40-41/6-7 Kids/7-8 Womens/6-7 Mens is just $9.99 (was $12.99 per Walmart)! That's 23% OFF — you save $3.00. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #3 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -72,11 +72,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-👀 Worth a serious look — Rocky Men s FQ0008723 Hiking Boot is just $86.99 (was $144.99 per Walmart)! That's 40% OFF — you save $58.00. 💰
+👀 Worth a serious look — Hudson Baby Cotton Rich Newborn and Terry Socks Gray Arrows 12-Pack 6-12 Months is just $15.04 (was $26.99 per Walmart)! That's 44% OFF — you save $11.95. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #4 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
 
 ---
 
@@ -84,11 +84,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-💸 Deal of the day — Double Coin RT600 10.00R22.5 141/139L G Commercial Tire is just $347.06 (was $508.32 per Walmart)! That's 31% OFF — you save $161.26. 💰
+💸 Deal of the day — Luvable Friends Unisex Baby Grow with Me Cotton Terry Socks Yellow 0-6 and 6-12 Months is just $17.99 (was $29.99 per Walmart)! That's 40% OFF — you save $12.00. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #5 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
 
 ---
 
@@ -96,11 +96,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🔥 Today's steal — Better Homes & Gardens Gel Comfort Kayla Collection Rich Black 20 x 32 Anti-Fatigue Kitchen Mat is just $20.89 (was $27.37 per Walmart)! That's 23% OFF — you save $6.48. 💰
+🔥 Today's steal — Hudson Baby Infant Boy Cotton Long-Sleeve Bodysuits Buffalo Plaid Bear 5-Pack 0-3 Months is just $14.67 (was $38.99 per Walmart)! That's 62% OFF — you save $24.32. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #6 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
 
 ---
 
@@ -108,95 +108,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-✅ Price-checked find — LEGO Marvel Iron Man and His Awesome Friends Loki vs Team Iron Man - Building Toy for Boys & Girls Ages 4+ - Preschool Toy for Marvel Fans - Super Hero Figures - Gift for Birthdays - 11211 is just $38.99 (was $49.99 per Walmart)! That's 22% OFF — you save $11.00. 💰
+✅ Price-checked find — Hudson Baby Boys Thermal Preemie Layette Set 4pc Long Sleeve Outfit Moose Preemie is just $11.19 (was $13.99 per Walmart)! That's 20% OFF — you save $2.80. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #7 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
-
----
-
-## REEL 1 — reel_1.png
-
-#ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
-
-🔥 STEAL ALERT 🤯 Keter Vertical 4x2 ft. Outdoor Storage Shed Weatherproof Lockable Double Doors Ashwood dropped to $299.00 (was $399.99 per Walmart) — 25% OFF!
-
-Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
-.
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement #reels #reelsinstagram #dealreels #instareels
-
----
-
-## REEL 2 — reel_2.png
-
-#ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
-
-✅ PRICE CHECKED 🤯 Hudson Baby Infant Girls Headband and Socks Set Pink Gray 0-9 Months dropped to $11.67 (was $18.99 per Walmart) — 38% OFF!
-
-Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
-.
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd #reels #reelsinstagram #dealreels #instareels
-
----
-
-## REEL 3 — reel_3.png
-
-#ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
-
-🚨 PRICE DROP 🤯 Rein BKN0006R CV Joint Boot Kit Fits select: 1985-1986 VOLKSWAGEN GOLF 1987 VOLKSWAGEN GTI dropped to $25.59 (was $36.79 per Walmart) — 30% OFF!
-
-Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
-.
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing #reels #reelsinstagram #dealreels #instareels
-
----
-
-## REEL 4 — reel_4.png
-
-#ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
-
-👀 Don't sleep on this 🤯 Brinks 44mm Laminated Steel Padlock with 2in Boron Shackle 2 pack dropped to $19.97 (was $34.00 per Walmart) — 41% OFF!
-
-Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
-.
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement #reels #reelsinstagram #dealreels #instareels
-
----
-
-## TIKTOK 1 — reel_1.png
-
-#ad #WalmartPartner — commissions earned on purchases.
-
-Keter Vertical 4x2 ft. Outdoor Storage Shed Weatherproof Lockable Double Doors Ashwood — $299.00 (was $399.99 per Walmart), 25% off. It's #8 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #tools
-
----
-
-## TIKTOK 2 — reel_2.png
-
-#ad #WalmartPartner — commissions earned on purchases.
-
-Hudson Baby Infant Girls Headband and Socks Set Pink Gray 0-9 Months — $11.67 (was $18.99 per Walmart), 38% off. It's #9 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #apparel
-
----
-
-## TIKTOK 3 — reel_3.png
-
-#ad #WalmartPartner — commissions earned on purchases.
-
-Rein BKN0006R CV Joint Boot Kit Fits select: 1985-1986 VOLKSWAGEN GOLF 1987 VOLKSWAGEN GTI — $25.59 (was $36.79 per Walmart), 30% off. It's #10 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #automotive
-
----
-
-## TIKTOK 4 — reel_4.png
-
-#ad #WalmartPartner — commissions earned on purchases.
-
-Brinks 44mm Laminated Steel Padlock with 2in Boron Shackle 2 pack — $19.97 (was $34.00 per Walmart), 41% off. It's #11 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #tools
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
 
 ---
 
@@ -208,11 +124,11 @@ Brinks 44mm Laminated Steel Padlock with 2in Boron Shackle 2 pack — $19.97 (wa
 
 🔥 Today's Top 5 — swipe through, save for later 📌
 
-1. Drake Waterfowl Buckshot Eqwader 1600 Neoprene Wader 3.0 — $136.46 (50% off)
-2. KurlsPlus Paddle Comb Rose — $17.29 (21% off)
-3. Luvable Friends Unisex Baby Newborn and Baby Socks Set White — $15.99 (40% off)
-4. Rocky Men s FQ0008723 Hiking Boot — $86.99 (40% off)
-5. Double Coin RT600 10.00R22.5 141/139L G Commercial Tire — $347.06 (31% off)
+1. Luvable Friends Infant Girl Newborn and Baby Terry Socks Bal — $20.18 (48% off)
+2. (2 pack) Thyme & Table 2-Piece Jumbo Pop-Out Ice Tray Set — $10.88 (27% off)
+3. Hudson Baby Kids and Adult Water Shoes for Sports Yoga Beach — $9.99 (23% off)
+4. Hudson Baby Cotton Rich Newborn and Terry Socks Gray Arrows  — $15.04 (44% off)
+5. Luvable Friends Unisex Baby Grow with Me Cotton Terry Socks  — $17.99 (40% off)
 
 Every link → snagdaily.com/today (🔗 in bio) — numbers match the list. 💬 Comment a number and we'll DM that link!
 .
@@ -222,12 +138,12 @@ Every link → snagdaily.com/today (🔗 in bio) — numbers match the list. �
 
 ## REEL 5 — reel_5.png
 
-🔥 TODAY'S TOP DEALS — up to 52% OFF at Walmart! Which one are you grabbing? 👇
+🔥 TODAY'S TOP DEALS — up to 62% OFF at Walmart! Which one are you grabbing? 👇
 
-1. Drake Waterfowl Buckshot Eqwader 1600 Neopre — $136.46
-2. KurlsPlus Paddle Comb Rose — $17.29
-3. Luvable Friends Unisex Baby Newborn and Baby — $15.99
-4. Rocky Men s FQ0008723 Hiking Boot — $86.99
+1. Luvable Friends Infant Girl Newborn and Baby — $20.18
+2. (2 pack) Thyme & Table 2-Piece Jumbo Pop-Out — $10.88
+3. Hudson Baby Kids and Adult Water Shoes for S — $9.99
+4. Hudson Baby Cotton Rich Newborn and Terry So — $15.04
 
 🔗 All of today's deals are in my bio → @snagdailydeals
 

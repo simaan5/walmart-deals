@@ -1,4 +1,4 @@
-# SnagDaily Instagram kit — Dec 6, 2026
+# SnagDaily Instagram kit — Dec 7, 2026
 
 ## POST 📌 — pinned1_post.png
 
@@ -36,11 +36,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🔥 Today's steal — Luvable Friends Baby Boy Layette Gift Cube Fire Truck 0-6 Months is just $60.99 (was $94.67 per Walmart)! That's 35% OFF — you save $33.68. 💰
+🔥 Today's steal — International Computational Intelligence Knowledge-Based Intelligent Techniques in Character Recognition Book 9 (Hardcover) is just $154.22 (was $300.00 per Walmart)! That's 48% OFF — you save $145.78. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #1 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds
 
 ---
 
@@ -48,11 +48,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-✅ Price-checked find — Jessica Simpson Women s Daphne Studded Satchel Handbag Polyurethane Wheat is just $23.31 (was $35.00 per Walmart)! That's 33% OFF — you save $11.69. 💰
+✅ Price-checked find — Enginetech S93158-.75 Engine Premium Piston Ring Complete Set is just $75.75 (was $141.93 per Walmart)! That's 46% OFF — you save $66.18. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #2 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing
 
 ---
 
@@ -60,7 +60,7 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🚨 Hot markdown alert — Toter 64 gallon black garbage can with wheels and lid is just $98.00 (was $136.21 per Walmart)! That's 28% OFF — you save $38.21. 💰
+🚨 Hot markdown alert — Murakami (Noma Bar) Tote Bag (Hardcover) is just $22.00 (was $40.02 per Walmart)! That's 45% OFF — you save $18.02. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #3 on today's list. Prices verified at post time and can change fast!
 .
@@ -72,11 +72,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-👀 Worth a serious look — Vizari Zodiac Firm Ground Soccer Cleats for Kids – Durable Lightweight Soccer Shoes for Boys and Girls Black 8 is just $23.99 (was $29.99 per Walmart)! That's 20% OFF — you save $6.00. 💰
+👀 Worth a serious look — Journee Women s Jersie Knit Foldable Ballet Flats Widths Available is just $39.04 (was $64.99 per Walmart)! That's 39% OFF — you save $25.95. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #4 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -84,11 +84,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-💸 Deal of the day — White Mark Women s Super Soft Camo Print Leggings is just $12.99 (was $25.99 per Walmart)! That's 50% OFF — you save $13.00. 💰
+💸 Deal of the day — Royal & Langnickel Essentials - 12ml Artist Watercolor Paint Tubes Pack 24 Colors | WAT12-24 | is just $10.68 (was $17.49 per Walmart)! That's 38% OFF — you save $6.81. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #5 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
 
 ---
 
@@ -96,11 +96,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🔥 Today's steal — Bambini Girls Baby Caps is just $12.64 (was $18.21 per Walmart)! That's 30% OFF — you save $5.57. 💰
+🔥 Today's steal — Luvable Friends Baby Boy Layette Gift Cube Fire Truck 0-6 Months is just $60.99 (was $94.67 per Walmart)! That's 35% OFF — you save $33.68. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #6 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
 
 ---
 
@@ -108,11 +108,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-✅ Price-checked find — (2 pack) Thyme & Table 2-Piece Jumbo Pop-Out Ice Tray Set is just $10.88 (was $15.06 per Walmart)! That's 27% OFF — you save $4.18. 💰
+✅ Price-checked find — Madeline Tote Bag (Hardcover) is just $22.00 (was $33.32 per Walmart)! That's 34% OFF — you save $11.32. 💰
 
 🔗 Link in bio → snagdaily.com/today — it's #7 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -120,11 +120,11 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🔥 STEAL ALERT 🤯 Luvable Friends Infant Boy Grow with Me Cotton Terry Socks Blue Green 0-6 and 6-12 Months dropped to $17.99 (was $29.99 per Walmart) — 40% OFF!
+🔥 STEAL ALERT 🤯 Cruel Hand - Lock and Key - Rock - Vinyl dropped to $14.98 (was $21.72 per Walmart) — 31% OFF!
 
 Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd #reels #reelsinstagram #dealreels #instareels
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds #reels #reelsinstagram #dealreels #instareels
 
 ---
 
@@ -132,11 +132,11 @@ Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-✅ PRICE CHECKED 🤯 Luvable Friends Infant Boy Newborn and Baby Terry Socks Blue Navy Sneakers 0-6 Months dropped to $9.99 (was $16.99 per Walmart) — 41% OFF!
+✅ PRICE CHECKED 🤯 Bilstein - BIL B6 Series Shocks- (Part # 22-247049 ) dropped to $142.30 (was $179.00 per Walmart) — 20% OFF!
 
 Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd #reels #reelsinstagram #dealreels #instareels
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing #reels #reelsinstagram #dealreels #instareels
 
 ---
 
@@ -144,11 +144,11 @@ Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🚨 PRICE DROP 🤯 Hudson Baby Infant Boy Cotton Rich Newborn and Terry Socks Modern Elephant 0-6 Months dropped to $10.05 (was $14.99 per Walmart) — 33% OFF!
+🚨 PRICE DROP 🤯 Toter 64 gallon black garbage can with wheels and lid dropped to $98.00 (was $136.21 per Walmart) — 28% OFF!
 
 Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd #reels #reelsinstagram #dealreels #instareels
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok #reels #reelsinstagram #dealreels #instareels
 
 ---
 
@@ -156,11 +156,11 @@ Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-👀 Don't sleep on this 🤯 Hudson Baby Infant Girl Cotton Rich Newborn and Terry Socks Ballet 12-Pack 0-6 Months dropped to $12.91 (was $16.99 per Walmart) — 24% OFF!
+👀 Don't sleep on this 🤯 1020 Men s 8 Composite Toe Waterproof Logger Brown dropped to $68.71 (was $89.92 per Walmart) — 23% OFF!
 
 Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd #reels #reelsinstagram #dealreels #instareels
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram #dealreels #instareels
 
 ---
 
@@ -168,8 +168,8 @@ Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-Luvable Friends Infant Boy Grow with Me Cotton Terry Socks Blue Green 0-6 and 6-12 Months — $17.99 (was $29.99 per Walmart), 40% off. It's #8 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #apparel
+Cruel Hand - Lock and Key - Rock - Vinyl — $14.98 (was $21.72 per Walmart), 31% off. It's #8 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
+#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #electronics
 
 ---
 
@@ -177,8 +177,8 @@ Luvable Friends Infant Boy Grow with Me Cotton Terry Socks Blue Green 0-6 and 6-
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-Luvable Friends Infant Boy Newborn and Baby Terry Socks Blue Navy Sneakers 0-6 Months — $9.99 (was $16.99 per Walmart), 41% off. It's #9 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #apparel
+Bilstein - BIL B6 Series Shocks- (Part # 22-247049 ) — $142.30 (was $179.00 per Walmart), 20% off. It's #9 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
+#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #automotive
 
 ---
 
@@ -186,8 +186,8 @@ Luvable Friends Infant Boy Newborn and Baby Terry Socks Blue Navy Sneakers 0-6 M
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-Hudson Baby Infant Boy Cotton Rich Newborn and Terry Socks Modern Elephant 0-6 Months — $10.05 (was $14.99 per Walmart), 33% off. It's #10 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #apparel
+Toter 64 gallon black garbage can with wheels and lid — $98.00 (was $136.21 per Walmart), 28% off. It's #10 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
+#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #home
 
 ---
 
@@ -195,8 +195,8 @@ Hudson Baby Infant Boy Cotton Rich Newborn and Terry Socks Modern Elephant 0-6 M
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-Hudson Baby Infant Girl Cotton Rich Newborn and Terry Socks Ballet 12-Pack 0-6 Months — $12.91 (was $16.99 per Walmart), 24% off. It's #11 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #apparel
+1020 Men s 8 Composite Toe Waterproof Logger Brown — $68.71 (was $89.92 per Walmart), 23% off. It's #11 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
+#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #shoes
 
 ---
 
@@ -208,11 +208,11 @@ Hudson Baby Infant Girl Cotton Rich Newborn and Terry Socks Ballet 12-Pack 0-6 M
 
 🔥 Today's Top 5 — swipe through, save for later 📌
 
-1. Luvable Friends Baby Boy Layette Gift Cube Fire Truck 0-6 Mo — $60.99 (35% off)
-2. Jessica Simpson Women s Daphne Studded Satchel Handbag Polyu — $23.31 (33% off)
-3. Toter 64 gallon black garbage can with wheels and lid — $98.00 (28% off)
-4. Vizari Zodiac Firm Ground Soccer Cleats for Kids – Durable L — $23.99 (20% off)
-5. White Mark Women s Super Soft Camo Print Leggings — $12.99 (50% off)
+1. International Computational Intelligence Knowledge-Based Int — $154.22 (48% off)
+2. Enginetech S93158-.75 Engine Premium Piston Ring Complete Se — $75.75 (46% off)
+3. Murakami (Noma Bar) Tote Bag (Hardcover) — $22.00 (45% off)
+4. Journee Women s Jersie Knit Foldable Ballet Flats Widths Ava — $39.04 (39% off)
+5. Royal & Langnickel Essentials - 12ml Artist Watercolor Paint — $10.68 (38% off)
 
 Every link → snagdaily.com/today (🔗 in bio) — numbers match the list. 💬 Comment a number and we'll DM that link!
 .
@@ -222,12 +222,12 @@ Every link → snagdaily.com/today (🔗 in bio) — numbers match the list. �
 
 ## REEL 5 — reel_5.png
 
-🔥 TODAY'S TOP DEALS — up to 50% OFF at Walmart! Which one are you grabbing? 👇
+🔥 TODAY'S TOP DEALS — up to 48% OFF at Walmart! Which one are you grabbing? 👇
 
-1. Luvable Friends Baby Boy Layette Gift Cube F — $60.99
-2. Jessica Simpson Women s Daphne Studded Satch — $23.31
-3. Toter 64 gallon black garbage can with wheel — $98.00
-4. Vizari Zodiac Firm Ground Soccer Cleats for  — $23.99
+1. International Computational Intelligence Kno — $154.22
+2. Enginetech S93158-.75 Engine Premium Piston  — $75.75
+3. Murakami (Noma Bar) Tote Bag (Hardcover) — $22.00
+4. Journee Women s Jersie Knit Foldable Ballet  — $39.04
 
 🔗 All of today's deals are in my bio → @snagdailydeals
 

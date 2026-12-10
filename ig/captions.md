@@ -1,4 +1,4 @@
-# SnagDaily Instagram kit — Dec 7, 2026
+# SnagDaily Instagram kit — Dec 10, 2026
 
 ## POST 📌 — pinned1_post.png
 
@@ -36,11 +36,13 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🔥 Today's steal — International Computational Intelligence Knowledge-Based Intelligent Techniques in Character Recognition Book 9 (Hardcover) is just $154.22 (was $300.00 per Walmart)! That's 48% OFF — you save $145.78. 💰
+👀 Worth a look — Old Spice 2-in-1 Face and Body Wash for Men Dragonblast Warm Woodsy Scent 24 fl oz
 
-🔗 Link in bio → snagdaily.com/today — it's #1 on today's list. Prices verified at post time and can change fast!
+See today's price at Walmart.
+
+🔗 Link in bio → snagdaily.com/today — it's #1 on today's list.
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
 
 ---
 
@@ -48,11 +50,13 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-✅ Price-checked find — Enginetech S93158-.75 Engine Premium Piston Ring Complete Set is just $75.75 (was $141.93 per Walmart)! That's 46% OFF — you save $66.18. 💰
+👀 Worth a look — Bestway Xtreme Air 8FT Outdoor Trampoline No-Gap Enclosure Anti-Rust Steel Fast Setup
 
-🔗 Link in bio → snagdaily.com/today — it's #2 on today's list. Prices verified at post time and can change fast!
+See today's price at Walmart.
+
+🔗 Link in bio → snagdaily.com/today — it's #2 on today's list.
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
 
 ---
 
@@ -60,11 +64,13 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🚨 Hot markdown alert — Murakami (Noma Bar) Tote Bag (Hardcover) is just $22.00 (was $40.02 per Walmart)! That's 45% OFF — you save $18.02. 💰
+👀 Worth a look — LEDREM Narrow Sofa Tables Console Tables Easy Assembly for Living Room or Entryway Black
 
-🔗 Link in bio → snagdaily.com/today — it's #3 on today's list. Prices verified at post time and can change fast!
+See today's price at Walmart.
+
+🔗 Link in bio → snagdaily.com/today — it's #3 on today's list.
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
 
 ---
 
@@ -72,11 +78,14 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-👀 Worth a serious look — Journee Women s Jersie Knit Foldable Ballet Flats Widths Available is just $39.04 (was $64.99 per Walmart)! That's 39% OFF — you save $25.95. 💰
+📋 Walmart feed price — Invicta Men s 1513 I Force Collection Stainless Steel and Cloth Watch is $60.21.
 
-🔗 Link in bio → snagdaily.com/today — it's #4 on today's list. Prices verified at post time and can change fast!
+Walmart feed price as of Dec 6, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 6, 2026 · checked Dec 10, 2026
+
+🔗 Link in bio → snagdaily.com/today — it's #4 on today's list.
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -84,11 +93,14 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-💸 Deal of the day — Royal & Langnickel Essentials - 12ml Artist Watercolor Paint Tubes Pack 24 Colors | WAT12-24 | is just $10.68 (was $17.49 per Walmart)! That's 38% OFF — you save $6.81. 💰
+📋 Walmart feed price — Answer 25 Peak Gloves Red/Black Youth - XS 442871 is $34.99.
 
-🔗 Link in bio → snagdaily.com/today — it's #5 on today's list. Prices verified at post time and can change fast!
+Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 10, 2026
+
+🔗 Link in bio → snagdaily.com/today — it's #5 on today's list.
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -96,11 +108,13 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🔥 Today's steal — Luvable Friends Baby Boy Layette Gift Cube Fire Truck 0-6 Months is just $60.99 (was $94.67 per Walmart)! That's 35% OFF — you save $33.68. 💰
+👀 Worth a look — VTech® Dora Adventure Calls Learning Phone Interactive Learning Toy for Kids Ages 3 to 6 Years Old
 
-🔗 Link in bio → snagdaily.com/today — it's #6 on today's list. Prices verified at post time and can change fast!
+See today's price at Walmart.
+
+🔗 Link in bio → snagdaily.com/today — it's #6 on today's list.
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
 
 ---
 
@@ -108,11 +122,14 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-✅ Price-checked find — Madeline Tote Bag (Hardcover) is just $22.00 (was $33.32 per Walmart)! That's 34% OFF — you save $11.32. 💰
+📋 Walmart feed price — Yaktrax Pro Traction Cleats for Walking Jogging or Hiking on Snow and Ice Medium is $29.99.
 
-🔗 Link in bio → snagdaily.com/today — it's #7 on today's list. Prices verified at post time and can change fast!
+Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 10, 2026
+
+🔗 Link in bio → snagdaily.com/today — it's #7 on today's list.
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
 
 ---
 
@@ -120,11 +137,13 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🔥 STEAL ALERT 🤯 Cruel Hand - Lock and Key - Rock - Vinyl dropped to $14.98 (was $21.72 per Walmart) — 31% OFF!
+👀 Worth a look — Microwave Egg Maker a Healthy Breakfast Cooking Utensil by Chef Buddy- Kitchen Essentials Easy to Make- Holds Up to Two Eggs and Cooks in 45 Seconds
 
-Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
+See today's price at Walmart.
+
+Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds #reels #reelsinstagram #dealreels #instareels
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok #reels #reelsinstagram
 
 ---
 
@@ -132,35 +151,13 @@ Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-✅ PRICE CHECKED 🤯 Bilstein - BIL B6 Series Shocks- (Part # 22-247049 ) dropped to $142.30 (was $179.00 per Walmart) — 20% OFF!
+👀 Worth a look — 10 Strawberry Street Simply White 12 fl oz Ceramic Mug Set of 6
 
-Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
+See today's price at Walmart.
+
+Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing #reels #reelsinstagram #dealreels #instareels
-
----
-
-## REEL 3 — reel_3.png
-
-#ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
-
-🚨 PRICE DROP 🤯 Toter 64 gallon black garbage can with wheels and lid dropped to $98.00 (was $136.21 per Walmart) — 28% OFF!
-
-Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
-.
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok #reels #reelsinstagram #dealreels #instareels
-
----
-
-## REEL 4 — reel_4.png
-
-#ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
-
-👀 Don't sleep on this 🤯 1020 Men s 8 Composite Toe Waterproof Logger Brown dropped to $68.71 (was $89.92 per Walmart) — 23% OFF!
-
-Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
-.
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram #dealreels #instareels
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok #reels #reelsinstagram
 
 ---
 
@@ -168,8 +165,11 @@ Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-Cruel Hand - Lock and Key - Rock - Vinyl — $14.98 (was $21.72 per Walmart), 31% off. It's #8 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #electronics
+👀 Worth a look — Microwave Egg Maker a Healthy Breakfast Cooking Utensil by Chef Buddy- Kitchen Essentials Easy to Make- Holds Up to Two Eggs and Cooks in 45 Seconds
+See today's price at Walmart.
+
+It's #8 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
 
 ---
 
@@ -177,26 +177,11 @@ Cruel Hand - Lock and Key - Rock - Vinyl — $14.98 (was $21.72 per Walmart), 31
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-Bilstein - BIL B6 Series Shocks- (Part # 22-247049 ) — $142.30 (was $179.00 per Walmart), 20% off. It's #9 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #automotive
+👀 Worth a look — 10 Strawberry Street Simply White 12 fl oz Ceramic Mug Set of 6
+See today's price at Walmart.
 
----
-
-## TIKTOK 3 — reel_3.png
-
-#ad #WalmartPartner — commissions earned on purchases.
-
-Toter 64 gallon black garbage can with wheels and lid — $98.00 (was $136.21 per Walmart), 28% off. It's #10 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #home
-
----
-
-## TIKTOK 4 — reel_4.png
-
-#ad #WalmartPartner — commissions earned on purchases.
-
-1020 Men s 8 Composite Toe Waterproof Logger Brown — $68.71 (was $89.92 per Walmart), 23% off. It's #11 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #shoes
+It's #9 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
 
 ---
 
@@ -206,34 +191,34 @@ Toter 64 gallon black garbage can with wheels and lid — $98.00 (was $136.21 pe
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🔥 Today's Top 5 — swipe through, save for later 📌
+Today's picks — swipe through, save for later 📌
 
-1. International Computational Intelligence Knowledge-Based Int — $154.22 (48% off)
-2. Enginetech S93158-.75 Engine Premium Piston Ring Complete Se — $75.75 (46% off)
-3. Murakami (Noma Bar) Tote Bag (Hardcover) — $22.00 (45% off)
-4. Journee Women s Jersie Knit Foldable Ballet Flats Widths Ava — $39.04 (39% off)
-5. Royal & Langnickel Essentials - 12ml Artist Watercolor Paint — $10.68 (38% off)
+1. Old Spice 2-in-1 Face and Body Wash for Men Dragonblast Warm — See today's price at Walmart.
+2. Bestway Xtreme Air 8FT Outdoor Trampoline No-Gap Enclosure A — See today's price at Walmart.
+3. LEDREM Narrow Sofa Tables Console Tables Easy Assembly for L — See today's price at Walmart.
+4. Invicta Men s 1513 I Force Collection Stainless Steel and Cl — $60.21 (Walmart feed price, dated on the card)
+5. Answer 25 Peak Gloves Red/Black Youth - XS 442871 — $34.99 (Walmart feed price, dated on the card)
 
-Every link → snagdaily.com/today (🔗 in bio) — numbers match the list. 💬 Comment a number and we'll DM that link!
+Every link → snagdaily.com/today (🔗 in bio) — numbers match the list.
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #top5 #dealsoftheday
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
 
 ---
 
 ## REEL 5 — reel_5.png
 
-🔥 TODAY'S TOP DEALS — up to 48% OFF at Walmart! Which one are you grabbing? 👇
+Today's Walmart picks. A price is shown only when it came from Walmart's feed, with the date on the card.
 
-1. International Computational Intelligence Kno — $154.22
-2. Enginetech S93158-.75 Engine Premium Piston  — $75.75
-3. Murakami (Noma Bar) Tote Bag (Hardcover) — $22.00
-4. Journee Women s Jersie Knit Foldable Ballet  — $39.04
+1. Old Spice 2-in-1 Face and Body Wash for Men  — see today's price at Walmart
+2. Bestway Xtreme Air 8FT Outdoor Trampoline No — see today's price at Walmart
+3. LEDREM Narrow Sofa Tables Console Tables Eas — see today's price at Walmart
+4. Invicta Men s 1513 I Force Collection Stainl — $60.21 (feed price)
 
-🔗 All of today's deals are in my bio → @snagdailydeals
+🔗 All of today's picks are in my bio → @snagdailydeals
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram #dealreels #topdeals
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram
 
 ---
 
@@ -241,11 +226,13 @@ Every link → snagdaily.com/today (🔗 in bio) — numbers match the list. �
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🔥 TOP 5 Walmart deals today — watch till #1! 👀 Real prices, biggest savings, hand-picked.
+Today's Walmart picks — watch till #1.
 
-Follow @snagdailydeals for new deals every single day — they're all at snagdaily.com/today (🔗 link in bio).
+A price is shown only when Walmart's feed provided it, with the feed date. Otherwise, see today's price at Walmart.
+
+Follow @snagdailydeals — they're all at snagdaily.com/today (🔗 link in bio).
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram #walmartfinds #dealreels #under5 #top5
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram
 
 ---
 

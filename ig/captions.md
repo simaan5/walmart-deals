@@ -1,4 +1,4 @@
-# SnagDaily Instagram kit — Dec 11, 2026
+# SnagDaily Instagram kit — Dec 12, 2026
 
 ## POST 📌 — pinned1_post.png
 
@@ -36,14 +36,14 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — UNO Card Carrying Case Game Not Included Kids 3+ is $12.90.
+📋 Walmart feed price — Delphi FE0300 Electric Fuel Pump Motor is $105.13.
 
-Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 11, 2026
+Walmart feed price as of Dec 6, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 6, 2026 · checked Dec 12, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #1 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing
 
 ---
 
@@ -51,14 +51,14 @@ Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 11, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — White Diamond Metal Polish with Long Lasting Sealant 12 FL. Oz. is $15.97.
+📋 Walmart feed price — Kuromi Girls 10.5 Chenille Mini Backpack Black is $14.98.
 
-Walmart feed price as of Dec 6, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 6, 2026 · checked Dec 11, 2026
+Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #2 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -66,14 +66,14 @@ Price source: Walmart feed, updated Dec 6, 2026 · checked Dec 11, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Azzaro Chrome Eau de Toilette Spray Cologne for Men 1.69 fl oz is $39.97.
+📋 Walmart feed price — Moultrie Edge 3 Cellular Trail Camera - 2 Pack is $93.64.
 
 Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 11, 2026
+Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #3 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
 
 ---
 
@@ -81,14 +81,14 @@ Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 11, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Omega Paw Lean-it Anywhere Cat Scratching Post with Catnip Gray Solid is $44.99.
+📋 Walmart feed price — Azzaro Chrome Eau de Toilette Spray Cologne for Men 1.69 fl oz is $39.97.
 
-Walmart feed price as of Dec 6, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 6, 2026 · checked Dec 11, 2026
+Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #4 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #petdeals #petsofinstagram #petlovers
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
 
 ---
 
@@ -96,10 +96,10 @@ Price source: Walmart feed, updated Dec 6, 2026 · checked Dec 11, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Babyletto Kiwi Recliner and Swivel Glider is $479.40.
+📋 Walmart feed price — Tara Sideboard Distressed White is $356.63.
 
 Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 11, 2026
+Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #5 on today's list.
 .
@@ -111,13 +111,14 @@ Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 11, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-👀 Worth a look — Bestway Xtreme Air 8FT Outdoor Trampoline No-Gap Enclosure Anti-Rust Steel Fast Setup
+📋 Walmart feed price — K&H Pet Products Heated Cat House for Outdoors Extra Wide Olive/Black 26.5 X 21.5 X 15.5 Inches is $72.26.
 
-See today's price at Walmart.
+Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #6 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #petdeals #petsofinstagram #petlovers
 
 ---
 
@@ -125,14 +126,14 @@ See today's price at Walmart.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — PC Accessory: Racing - HORI 7-Speed Racing Shifter is $92.99.
+📋 Walmart feed price — Pokemon TCG: 30th Celebration Binder Collection is $39.97.
 
 Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 11, 2026
+Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #7 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -140,10 +141,10 @@ Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 11, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Hudson Baby Unisex Baby Trapper Hat Mitten and Bootie Set Giraffe 0-6 Months is $13.98.
+📋 Walmart feed price — Tactics Collection Fanny Pack Scout Waist Crossbody Men and Women Belt Bag Navy is $34.99.
 
-Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 11, 2026
+Walmart feed price as of Dec 6, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 6, 2026 · checked Dec 12, 2026
 
 Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
@@ -155,14 +156,14 @@ Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Garmin Varia RTL515 Rearview Radar with Tail Light is $149.99.
+📋 Walmart feed price — Beats by Dr. Dre Solo4 On-Ear Wireless Bluetooth Headphones Drenched Gray is $129.95.
 
 Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 11, 2026
+Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
 
 Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts #reels #reelsinstagram
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds #reels #reelsinstagram
 
 ---
 
@@ -170,14 +171,14 @@ Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Bilstein - BIL B6 Series Shocks- (Part # 22-247049 ) is $142.30.
+📋 Walmart feed price — LEGO Icons Lord of the Rings Barad-dûr Building Set for Adults - Lord of the Rings Collectible for Fans - Includes 6 Minifigures - Gift for Men and Women - 10333 is $459.99.
 
-Walmart feed price as of Dec 6, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 6, 2026 · checked Dec 11, 2026
+Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
 
 Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing #reels #reelsinstagram
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts #reels #reelsinstagram
 
 ---
 
@@ -185,14 +186,14 @@ Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Dial DIA06058 Heavy-Duty Hand Cleaner 1 Each Orange 101.4 fl oz (3 L) is $21.90.
+📋 Walmart feed price — Hudson Baby Infant and Toddler Water Shoes for Sports Yoga Beach and Outdoors Paisley Punch 6-12M/3-4 Toddler is $9.99.
 
 Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 11, 2026
+Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
 
 Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds #reels #reelsinstagram
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram
 
 ---
 
@@ -200,9 +201,9 @@ Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Hudson Baby Unisex Baby Trapper Hat Mitten and Bootie Set Giraffe 0-6 Months is $13.98.
-Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 11, 2026
+📋 Walmart feed price — Tactics Collection Fanny Pack Scout Waist Crossbody Men and Women Belt Bag Navy is $34.99.
+Walmart feed price as of Dec 6, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 6, 2026 · checked Dec 12, 2026
 
 It's #8 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
 #walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
@@ -213,12 +214,12 @@ It's #8 on today's list → snagdaily.com/today (link in bio). Comment LINK for 
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Garmin Varia RTL515 Rearview Radar with Tail Light is $149.99.
+📋 Walmart feed price — Beats by Dr. Dre Solo4 On-Ear Wireless Bluetooth Headphones Drenched Gray is $129.95.
 Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 11, 2026
+Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
 
 It's #9 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds
 
 ---
 
@@ -226,12 +227,12 @@ It's #9 on today's list → snagdaily.com/today (link in bio). Comment LINK for 
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Bilstein - BIL B6 Series Shocks- (Part # 22-247049 ) is $142.30.
-Walmart feed price as of Dec 6, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 6, 2026 · checked Dec 11, 2026
+📋 Walmart feed price — LEGO Icons Lord of the Rings Barad-dûr Building Set for Adults - Lord of the Rings Collectible for Fans - Includes 6 Minifigures - Gift for Men and Women - 10333 is $459.99.
+Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
 
 It's #10 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
 
 ---
 
@@ -239,12 +240,12 @@ It's #10 on today's list → snagdaily.com/today (link in bio). Comment LINK for
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Dial DIA06058 Heavy-Duty Hand Cleaner 1 Each Orange 101.4 fl oz (3 L) is $21.90.
+📋 Walmart feed price — Hudson Baby Infant and Toddler Water Shoes for Sports Yoga Beach and Outdoors Paisley Punch 6-12M/3-4 Toddler is $9.99.
 Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 11, 2026
+Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
 
 It's #11 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -256,15 +257,15 @@ It's #11 on today's list → snagdaily.com/today (link in bio). Comment LINK for
 
 Today's picks — swipe through, save for later 📌
 
-1. UNO Card Carrying Case Game Not Included Kids 3+ — $12.90 (Walmart feed price, dated on the card)
-2. White Diamond Metal Polish with Long Lasting Sealant 12 FL.  — $15.97 (Walmart feed price, dated on the card)
-3. Azzaro Chrome Eau de Toilette Spray Cologne for Men 1.69 fl  — $39.97 (Walmart feed price, dated on the card)
-4. Omega Paw Lean-it Anywhere Cat Scratching Post with Catnip G — $44.99 (Walmart feed price, dated on the card)
-5. Babyletto Kiwi Recliner and Swivel Glider — $479.40 (Walmart feed price, dated on the card)
+1. Delphi FE0300 Electric Fuel Pump Motor — $105.13 (Walmart feed price, dated on the card)
+2. Kuromi Girls 10.5 Chenille Mini Backpack Black — $14.98 (Walmart feed price, dated on the card)
+3. Moultrie Edge 3 Cellular Trail Camera - 2 Pack — $93.64 (Walmart feed price, dated on the card)
+4. Azzaro Chrome Eau de Toilette Spray Cologne for Men 1.69 fl  — $39.97 (Walmart feed price, dated on the card)
+5. Tara Sideboard Distressed White — $356.63 (Walmart feed price, dated on the card)
 
 Every link → snagdaily.com/today (🔗 in bio) — numbers match the list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing
 
 ---
 
@@ -272,10 +273,10 @@ Every link → snagdaily.com/today (🔗 in bio) — numbers match the list.
 
 Today's Walmart picks. A price is shown only when it came from Walmart's feed, with the date on the card.
 
-1. UNO Card Carrying Case Game Not Included Kid — $12.90 (feed price)
-2. White Diamond Metal Polish with Long Lasting — $15.97 (feed price)
-3. Azzaro Chrome Eau de Toilette Spray Cologne  — $39.97 (feed price)
-4. Omega Paw Lean-it Anywhere Cat Scratching Po — $44.99 (feed price)
+1. Delphi FE0300 Electric Fuel Pump Motor — $105.13 (feed price)
+2. Kuromi Girls 10.5 Chenille Mini Backpack Bla — $14.98 (feed price)
+3. Moultrie Edge 3 Cellular Trail Camera - 2 Pa — $93.64 (feed price)
+4. Azzaro Chrome Eau de Toilette Spray Cologne  — $39.97 (feed price)
 
 🔗 All of today's picks are in my bio → @snagdailydeals
 

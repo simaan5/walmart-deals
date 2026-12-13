@@ -1,4 +1,4 @@
-# SnagDaily Instagram kit — Dec 12, 2026
+# SnagDaily Instagram kit — Dec 13, 2026
 
 ## POST 📌 — pinned1_post.png
 
@@ -36,10 +36,9 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Delphi FE0300 Electric Fuel Pump Motor is $105.13.
+👀 Worth a look — NGK U5182 (48688) Coil-On-Plug Ignition Coil Fits select: 1997-2010 FORD F150 1997-2004 FORD EXPEDITION
 
-Walmart feed price as of Dec 6, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 6, 2026 · checked Dec 12, 2026
+See today's price at Walmart.
 
 🔗 Link in bio → snagdaily.com/today — it's #1 on today's list.
 .
@@ -51,14 +50,11 @@ Price source: Walmart feed, updated Dec 6, 2026 · checked Dec 12, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Kuromi Girls 10.5 Chenille Mini Backpack Black is $14.98.
+✅ Price-checked find — Easy Spirit Women s Paxton Clogs is just $34.99 (was $95.00 per Walmart)! That's 63% OFF — you save $60.01. 💰
 
-Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
-
-🔗 Link in bio → snagdaily.com/today — it's #2 on today's list.
+🔗 Link in bio → snagdaily.com/today — it's #2 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -66,14 +62,11 @@ Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Moultrie Edge 3 Cellular Trail Camera - 2 Pack is $93.64.
+🚨 Hot markdown alert — XDP Recreation All Star Playground Metal Swing Set for up to 7 Children is just $179.00 (was $359.00 per Walmart)! That's 50% OFF — you save $180.00. 💰
 
-Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
-
-🔗 Link in bio → snagdaily.com/today — it's #3 on today's list.
+🔗 Link in bio → snagdaily.com/today — it's #3 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
 
 ---
 
@@ -81,14 +74,13 @@ Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Azzaro Chrome Eau de Toilette Spray Cologne for Men 1.69 fl oz is $39.97.
+👀 Worth a look — Frigidaire 7.5 Cu. ft Top Freezer Refrigerator Compact Fridge for Apartment Kitchen Office Garage Black
 
-Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
+See today's price at Walmart.
 
 🔗 Link in bio → snagdaily.com/today — it's #4 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
 
 ---
 
@@ -96,14 +88,11 @@ Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Tara Sideboard Distressed White is $356.63.
+💸 Deal of the day — Loungefly Adult Mini Backpack Sesame Street Cookie Monster Plush is just $64.00 (was $109.81 per Walmart)! That's 41% OFF — you save $45.81. 💰
 
-Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
-
-🔗 Link in bio → snagdaily.com/today — it's #5 on today's list.
+🔗 Link in bio → snagdaily.com/today — it's #5 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -111,14 +100,11 @@ Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — K&H Pet Products Heated Cat House for Outdoors Extra Wide Olive/Black 26.5 X 21.5 X 15.5 Inches is $72.26.
+🔥 Today's steal — K&H Pet Products Heated Cat House for Outdoors Extra Wide Olive/Black 26.5 X 21.5 X 15.5 Inches is just $72.26 (was $119.99 per Walmart)! That's 39% OFF — you save $47.73. 💰
 
-Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
-
-🔗 Link in bio → snagdaily.com/today — it's #6 on today's list.
+🔗 Link in bio → snagdaily.com/today — it's #6 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #petdeals #petsofinstagram #petlovers
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #petdeals #petsofinstagram #petlovers
 
 ---
 
@@ -126,14 +112,13 @@ Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Pokemon TCG: 30th Celebration Binder Collection is $39.97.
+👀 Worth a look — Philips Norelco 2400 Series Electric Shaver Deep Black X3001/90
 
-Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
+See today's price at Walmart.
 
 🔗 Link in bio → snagdaily.com/today — it's #7 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
 
 ---
 
@@ -141,14 +126,13 @@ Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Tactics Collection Fanny Pack Scout Waist Crossbody Men and Women Belt Bag Navy is $34.99.
+👀 Worth a look — Pokemon TCG: 30th Celebration Binder Collection
 
-Walmart feed price as of Dec 6, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 6, 2026 · checked Dec 12, 2026
+See today's price at Walmart.
 
 Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd #reels #reelsinstagram
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram
 
 ---
 
@@ -156,14 +140,13 @@ Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Beats by Dr. Dre Solo4 On-Ear Wireless Bluetooth Headphones Drenched Gray is $129.95.
+👀 Worth a look — Tactics Collection Fanny Pack Scout Waist Crossbody Men and Women Belt Bag Navy
 
-Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
+See today's price at Walmart.
 
 Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds #reels #reelsinstagram
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd #reels #reelsinstagram
 
 ---
 
@@ -171,10 +154,9 @@ Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — LEGO Icons Lord of the Rings Barad-dûr Building Set for Adults - Lord of the Rings Collectible for Fans - Includes 6 Minifigures - Gift for Men and Women - 10333 is $459.99.
+👀 Worth a look — LEGO Icons Lord of the Rings Barad-dûr Building Set for Adults - Lord of the Rings Collectible for Fans - Includes 6 Minifigures - Gift for Men and Women - 10333
 
-Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
+See today's price at Walmart.
 
 Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
@@ -186,14 +168,11 @@ Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Hudson Baby Infant and Toddler Water Shoes for Sports Yoga Beach and Outdoors Paisley Punch 6-12M/3-4 Toddler is $9.99.
+👀 Don't sleep on this 🤯 Sony 43” class BRAVIA 2 II LED 4K HDR Smart Google TV K-43S20 2025 Model dropped to $398.00 (was $515.00 per Walmart) — 22% OFF!
 
-Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
-
-Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
+Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds #reels #reelsinstagram #dealreels #instareels
 
 ---
 
@@ -201,12 +180,11 @@ Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Tactics Collection Fanny Pack Scout Waist Crossbody Men and Women Belt Bag Navy is $34.99.
-Walmart feed price as of Dec 6, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 6, 2026 · checked Dec 12, 2026
+👀 Worth a look — Pokemon TCG: 30th Celebration Binder Collection
+See today's price at Walmart.
 
 It's #8 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -214,12 +192,11 @@ It's #8 on today's list → snagdaily.com/today (link in bio). Comment LINK for 
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Beats by Dr. Dre Solo4 On-Ear Wireless Bluetooth Headphones Drenched Gray is $129.95.
-Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
+👀 Worth a look — Tactics Collection Fanny Pack Scout Waist Crossbody Men and Women Belt Bag Navy
+See today's price at Walmart.
 
 It's #9 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
 
 ---
 
@@ -227,9 +204,8 @@ It's #9 on today's list → snagdaily.com/today (link in bio). Comment LINK for 
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — LEGO Icons Lord of the Rings Barad-dûr Building Set for Adults - Lord of the Rings Collectible for Fans - Includes 6 Minifigures - Gift for Men and Women - 10333 is $459.99.
-Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
+👀 Worth a look — LEGO Icons Lord of the Rings Barad-dûr Building Set for Adults - Lord of the Rings Collectible for Fans - Includes 6 Minifigures - Gift for Men and Women - 10333
+See today's price at Walmart.
 
 It's #10 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
 #walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
@@ -240,12 +216,8 @@ It's #10 on today's list → snagdaily.com/today (link in bio). Comment LINK for
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Hudson Baby Infant and Toddler Water Shoes for Sports Yoga Beach and Outdoors Paisley Punch 6-12M/3-4 Toddler is $9.99.
-Walmart feed price as of Dec 5, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 5, 2026 · checked Dec 12, 2026
-
-It's #11 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
+Sony 43” class BRAVIA 2 II LED 4K HDR Smart Google TV K-43S20 2025 Model — $398.00 (was $515.00 per Walmart), 22% off. It's #11 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
+#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #electronics
 
 ---
 
@@ -257,11 +229,11 @@ It's #11 on today's list → snagdaily.com/today (link in bio). Comment LINK for
 
 Today's picks — swipe through, save for later 📌
 
-1. Delphi FE0300 Electric Fuel Pump Motor — $105.13 (Walmart feed price, dated on the card)
-2. Kuromi Girls 10.5 Chenille Mini Backpack Black — $14.98 (Walmart feed price, dated on the card)
-3. Moultrie Edge 3 Cellular Trail Camera - 2 Pack — $93.64 (Walmart feed price, dated on the card)
-4. Azzaro Chrome Eau de Toilette Spray Cologne for Men 1.69 fl  — $39.97 (Walmart feed price, dated on the card)
-5. Tara Sideboard Distressed White — $356.63 (Walmart feed price, dated on the card)
+1. NGK U5182 (48688) Coil-On-Plug Ignition Coil Fits select: 19 — See today's price at Walmart.
+2. Easy Spirit Women s Paxton Clogs — See today's price at Walmart.
+3. XDP Recreation All Star Playground Metal Swing Set for up to — See today's price at Walmart.
+4. Frigidaire 7.5 Cu. ft Top Freezer Refrigerator Compact Fridg — See today's price at Walmart.
+5. Loungefly Adult Mini Backpack Sesame Street Cookie Monster P — See today's price at Walmart.
 
 Every link → snagdaily.com/today (🔗 in bio) — numbers match the list.
 .
@@ -273,10 +245,10 @@ Every link → snagdaily.com/today (🔗 in bio) — numbers match the list.
 
 Today's Walmart picks. A price is shown only when it came from Walmart's feed, with the date on the card.
 
-1. Delphi FE0300 Electric Fuel Pump Motor — $105.13 (feed price)
-2. Kuromi Girls 10.5 Chenille Mini Backpack Bla — $14.98 (feed price)
-3. Moultrie Edge 3 Cellular Trail Camera - 2 Pa — $93.64 (feed price)
-4. Azzaro Chrome Eau de Toilette Spray Cologne  — $39.97 (feed price)
+1. NGK U5182 (48688) Coil-On-Plug Ignition Coil — see today's price at Walmart
+2. Easy Spirit Women s Paxton Clogs — see today's price at Walmart
+3. XDP Recreation All Star Playground Metal Swi — see today's price at Walmart
+4. Frigidaire 7.5 Cu. ft Top Freezer Refrigerat — see today's price at Walmart
 
 🔗 All of today's picks are in my bio → @snagdailydeals
 

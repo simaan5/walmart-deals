@@ -1,4 +1,4 @@
-# SnagDaily Instagram kit — Dec 14, 2026
+# SnagDaily Instagram kit — Dec 15, 2026
 
 ## POST 📌 — pinned1_post.png
 
@@ -36,14 +36,14 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Easy Spirit Women s Paxton Clogs is $34.99.
+📋 Walmart feed price — 9 ft Roll and Score Table Set with LED Scorer and 4 Balls Included by MD Sports is $399.00.
 
 Walmart feed price as of Dec 12, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 14, 2026
+Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 15, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #1 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
 
 ---
 
@@ -51,14 +51,14 @@ Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 14, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — 9 ft Roll and Score Table Set with LED Scorer and 4 Balls Included by MD Sports is $399.00.
+📋 Walmart feed price — Better Homes & Gardens Ezra 45 in Round Wood Dining Table Walnut Finish is $139.00.
 
 Walmart feed price as of Dec 12, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 14, 2026
+Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 15, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #2 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
 
 ---
 
@@ -66,10 +66,10 @@ Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 14, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Sylvania 9012 Basic Halogen Headlight Bulb 1 Pack Compatible with Multiple Cars is $19.75.
+📋 Walmart feed price — YADA Roadcam PRO 4K Dash Cam with Smart G-Sensor Parking Surveillance GPS App Connect BT532966 is $35.90.
 
 Walmart feed price as of Dec 12, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 14, 2026
+Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 15, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #3 on today's list.
 .
@@ -81,11 +81,14 @@ Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 14, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-👀 Worth a serious look — Brown Bellino Leather Laptop Messenger Bag is just $114.50 (was $217.99 per Walmart)! That's 47% OFF — you save $103.49. 💰
+📋 Walmart feed price — Ecko Alike Men s Lace Up Casual Sneaker is $19.99.
 
-🔗 Link in bio → snagdaily.com/today — it's #4 on today's list. Prices verified at post time and can change fast!
+Walmart feed price as of Dec 12, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 15, 2026
+
+🔗 Link in bio → snagdaily.com/today — it's #4 on today's list.
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -93,14 +96,14 @@ Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 14, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Farmland Traditions Dogs Love Jerky Dog Treats Premium Dog Jerky Variety Pack with Chicken Beef & Turkey 3 Pound Bag is $34.98.
+📋 Walmart feed price — Ultra PRO Semi-Rigid 1/2 Lip Sleeves 200ct is $19.97.
 
-Walmart feed price as of Dec 12, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 14, 2026
+Walmart feed price as of Dec 13, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 13, 2026 · checked Dec 15, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #5 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #petdeals #petsofinstagram #petlovers
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -108,14 +111,14 @@ Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 14, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Skechers Lawndale Analog Digital Chronograph Watch is $29.99.
+📋 Walmart feed price — Brown Bellino Leather Laptop Messenger Bag is $114.50.
 
 Walmart feed price as of Dec 13, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 13, 2026 · checked Dec 14, 2026
+Price source: Walmart feed, updated Dec 13, 2026 · checked Dec 15, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #6 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
 
 ---
 
@@ -123,14 +126,14 @@ Price source: Walmart feed, updated Dec 13, 2026 · checked Dec 14, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Loungefly Adult Mini Backpack Sesame Street Cookie Monster Plush is $64.00.
+📋 Walmart feed price — Azzaro Chrome Eau de Toilette Spray Cologne for Men 1.69 fl oz is $39.97.
 
 Walmart feed price as of Dec 12, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 14, 2026
+Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 15, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #7 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
 
 ---
 
@@ -138,14 +141,14 @@ Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 14, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Little Tikes Jump n Slide 9 x12 Inflatable Bouncer Inflatable Bounce House with Slide and Blower Multicolor- Indoor Outdoor Toy for Kids Girls Boys Ages 3 4 5+ is $225.00.
+📋 Walmart feed price — Farmland Traditions Dogs Love Jerky Dog Treats Premium Dog Jerky Variety Pack with Chicken Beef & Turkey 3 Pound Bag is $34.98.
 
 Walmart feed price as of Dec 12, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 14, 2026
+Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 15, 2026
 
 Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts #reels #reelsinstagram
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #petdeals #petsofinstagram #petlovers #reels #reelsinstagram
 
 ---
 
@@ -153,13 +156,14 @@ Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-👀 Worth a look — TrueBrew Automatic Coffee Machine
+📋 Walmart feed price — Skechers Lawndale Analog Digital Chronograph Watch is $29.99.
 
-See today's price at Walmart.
+Walmart feed price as of Dec 13, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 13, 2026 · checked Dec 15, 2026
 
 Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok #reels #reelsinstagram
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram
 
 ---
 
@@ -167,14 +171,14 @@ Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Philips Norelco 2400 Series Electric Shaver Deep Black X3001/90 is $39.96.
+📋 Walmart feed price — Little Tikes Jump n Slide 9 x12 Inflatable Bouncer Inflatable Bounce House with Slide and Blower Multicolor- Indoor Outdoor Toy for Kids Girls Boys Ages 3 4 5+ is $225.00.
 
 Walmart feed price as of Dec 12, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 14, 2026
+Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 15, 2026
 
 Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds #reels #reelsinstagram
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts #reels #reelsinstagram
 
 ---
 
@@ -182,10 +186,10 @@ Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Pokémon TCG: Mega Evolution Delta Reign Booster Bundle is $34.97.
+📋 Walmart feed price — Pokemon 889984 9 x 10.5 x 4.5 in. Eevee Big Ears Backpack by Loungefly - Mini is $68.99.
 
-Walmart feed price as of Dec 13, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 13, 2026 · checked Dec 14, 2026
+Walmart feed price as of Dec 12, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 15, 2026
 
 Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
@@ -197,12 +201,12 @@ Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Little Tikes Jump n Slide 9 x12 Inflatable Bouncer Inflatable Bounce House with Slide and Blower Multicolor- Indoor Outdoor Toy for Kids Girls Boys Ages 3 4 5+ is $225.00.
+📋 Walmart feed price — Farmland Traditions Dogs Love Jerky Dog Treats Premium Dog Jerky Variety Pack with Chicken Beef & Turkey 3 Pound Bag is $34.98.
 Walmart feed price as of Dec 12, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 14, 2026
+Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 15, 2026
 
 It's #8 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #petdeals #petsofinstagram #petlovers
 
 ---
 
@@ -210,11 +214,12 @@ It's #8 on today's list → snagdaily.com/today (link in bio). Comment LINK for 
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-👀 Worth a look — TrueBrew Automatic Coffee Machine
-See today's price at Walmart.
+📋 Walmart feed price — Skechers Lawndale Analog Digital Chronograph Watch is $29.99.
+Walmart feed price as of Dec 13, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 13, 2026 · checked Dec 15, 2026
 
 It's #9 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -222,12 +227,12 @@ It's #9 on today's list → snagdaily.com/today (link in bio). Comment LINK for 
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Philips Norelco 2400 Series Electric Shaver Deep Black X3001/90 is $39.96.
+📋 Walmart feed price — Little Tikes Jump n Slide 9 x12 Inflatable Bouncer Inflatable Bounce House with Slide and Blower Multicolor- Indoor Outdoor Toy for Kids Girls Boys Ages 3 4 5+ is $225.00.
 Walmart feed price as of Dec 12, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 14, 2026
+Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 15, 2026
 
 It's #10 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
 
 ---
 
@@ -235,9 +240,9 @@ It's #10 on today's list → snagdaily.com/today (link in bio). Comment LINK for
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Pokémon TCG: Mega Evolution Delta Reign Booster Bundle is $34.97.
-Walmart feed price as of Dec 13, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 13, 2026 · checked Dec 14, 2026
+📋 Walmart feed price — Pokemon 889984 9 x 10.5 x 4.5 in. Eevee Big Ears Backpack by Loungefly - Mini is $68.99.
+Walmart feed price as of Dec 12, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 12, 2026 · checked Dec 15, 2026
 
 It's #11 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
 #walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
@@ -252,15 +257,15 @@ It's #11 on today's list → snagdaily.com/today (link in bio). Comment LINK for
 
 Today's picks — swipe through, save for later 📌
 
-1. Easy Spirit Women s Paxton Clogs — $34.99 (Walmart feed price, dated on the card)
-2. 9 ft Roll and Score Table Set with LED Scorer and 4 Balls In — $399.00 (Walmart feed price, dated on the card)
-3. Sylvania 9012 Basic Halogen Headlight Bulb 1 Pack Compatible — $19.75 (Walmart feed price, dated on the card)
-4. Brown Bellino Leather Laptop Messenger Bag — See today's price at Walmart.
-5. Farmland Traditions Dogs Love Jerky Dog Treats Premium Dog J — $34.98 (Walmart feed price, dated on the card)
+1. 9 ft Roll and Score Table Set with LED Scorer and 4 Balls In — $399.00 (Walmart feed price, dated on the card)
+2. Better Homes & Gardens Ezra 45 in Round Wood Dining Table Wa — $139.00 (Walmart feed price, dated on the card)
+3. YADA Roadcam PRO 4K Dash Cam with Smart G-Sensor Parking Sur — $35.90 (Walmart feed price, dated on the card)
+4. Ecko Alike Men s Lace Up Casual Sneaker — $19.99 (Walmart feed price, dated on the card)
+5. Ultra PRO Semi-Rigid 1/2 Lip Sleeves 200ct — $19.97 (Walmart feed price, dated on the card)
 
 Every link → snagdaily.com/today (🔗 in bio) — numbers match the list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
 
 ---
 
@@ -268,10 +273,10 @@ Every link → snagdaily.com/today (🔗 in bio) — numbers match the list.
 
 Today's Walmart picks. A price is shown only when it came from Walmart's feed, with the date on the card.
 
-1. Easy Spirit Women s Paxton Clogs — $34.99 (feed price)
-2. 9 ft Roll and Score Table Set with LED Score — $399.00 (feed price)
-3. Sylvania 9012 Basic Halogen Headlight Bulb 1 — $19.75 (feed price)
-4. Brown Bellino Leather Laptop Messenger Bag — see today's price at Walmart
+1. 9 ft Roll and Score Table Set with LED Score — $399.00 (feed price)
+2. Better Homes & Gardens Ezra 45 in Round Wood — $139.00 (feed price)
+3. YADA Roadcam PRO 4K Dash Cam with Smart G-Se — $35.90 (feed price)
+4. Ecko Alike Men s Lace Up Casual Sneaker — $19.99 (feed price)
 
 🔗 All of today's picks are in my bio → @snagdailydeals
 

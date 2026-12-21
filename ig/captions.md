@@ -1,4 +1,4 @@
-# SnagDaily Instagram kit — Dec 20, 2026
+# SnagDaily Instagram kit — Dec 21, 2026
 
 ## POST 📌 — pinned1_post.png
 
@@ -36,9 +36,10 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-👀 Worth a look — Chicken Toys for Coop Chicken Swing Set Chicken Coop Accessories for Poultry Run with Perches Wood Stand Ladder Platforms for 10-15 Chickens Gray
+📋 Walmart feed price — (6 pack) Dr. Pol Incredi-Pol Favorites Chicken & Rice Canned Dog Food 12.5oz. is $19.98.
 
-See today's price at Walmart.
+Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 21, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #1 on today's list.
 .
@@ -50,13 +51,14 @@ See today's price at Walmart.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-👀 Worth a look — Good Ideas Impressions 50 Gal Corsican Rain Saver Barrel 2 Spigots Sandstone
+📋 Walmart feed price — Sennheiser AMBEO Soundbar Mini - Immersive 3D Audio for TV Movies and Music - Compact Device with Powerful Adaptive Features Multiple Connectivity and Intuitive Usage is $499.95.
 
-See today's price at Walmart.
+Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 21, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #2 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds
 
 ---
 
@@ -64,11 +66,13 @@ See today's price at Walmart.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🚨 Hot markdown alert — Sennheiser AMBEO Soundbar Mini - Immersive 3D Audio for TV Movies and Music - Compact Device with Powerful Adaptive Features Multiple Connectivity and Intuitive Usage is just $499.95 (was $949.95 per Walmart)! That's 47% OFF — you save $450.00. 💰
+👀 Worth a look — Azzaro Chrome Eau de Toilette Spray Cologne for Men 1.69 fl oz
 
-🔗 Link in bio → snagdaily.com/today — it's #3 on today's list. Prices verified at post time and can change fast!
+See today's price at Walmart.
+
+🔗 Link in bio → snagdaily.com/today — it's #3 on today's list.
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
 
 ---
 
@@ -76,13 +80,11 @@ See today's price at Walmart.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-👀 Worth a look — Azzaro Chrome Eau de Toilette Spray Cologne for Men 1.69 fl oz
+👀 Worth a serious look — Loloi Loren Collection LQ-03 Sand / Taupe Oriental Area Rug 7 -6 x 9 -6 is just $225.00 (was $418.00 per Walmart)! That's 46% OFF — you save $193.00. 💰
 
-See today's price at Walmart.
-
-🔗 Link in bio → snagdaily.com/today — it's #4 on today's list.
+🔗 Link in bio → snagdaily.com/today — it's #4 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
 
 ---
 
@@ -90,11 +92,14 @@ See today's price at Walmart.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-💸 Deal of the day — Hudson Baby Infant Girl Cotton Rich Newborn and Terry Socks Girl Safari 0-3 Months is just $14.99 (was $28.34 per Walmart)! That's 47% OFF — you save $13.35. 💰
+📋 Walmart feed price — KFFKFF 2L Ultrasonic Jewelry Cleaner with Digital Timer 40kHz 304 Stainless Steel 110V is $41.18.
 
-🔗 Link in bio → snagdaily.com/today — it's #5 on today's list. Prices verified at post time and can change fast!
+Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 21, 2026
+
+🔗 Link in bio → snagdaily.com/today — it's #5 on today's list.
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -102,11 +107,14 @@ See today's price at Walmart.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🔥 Today's steal — SinCiDo Electric Fireplace TV Stand for 65 Inch TVs Farmhouse LED Entertainment Center w/7 Colors Changing and Adjustable Shelves is just $269.99 (was $499.99 per Walmart)! That's 46% OFF — you save $230.00. 💰
+📋 Walmart feed price — Children s Packer Boot Chestnut Size - 12 is $53.74.
 
-🔗 Link in bio → snagdaily.com/today — it's #6 on today's list. Prices verified at post time and can change fast!
+Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 21, 2026
+
+🔗 Link in bio → snagdaily.com/today — it's #6 on today's list.
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -114,13 +122,14 @@ See today's price at Walmart.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-👀 Worth a look — Goodyear Ultragrip Performance + Suv 225/60R17 103V All- Season Tire
+📋 Walmart feed price — Sportspower Inflatable Bounce House with Slide for Kids Ages 3-10 Large Bouncy Castle with 400W Blower Heavy-Duty 600D Material Indoor Outdoor Backyard Jumping Bouncy Castle is $180.00.
 
-See today's price at Walmart.
+Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 21, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #7 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
 
 ---
 
@@ -128,11 +137,11 @@ See today's price at Walmart.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-🔥 STEAL ALERT 🤯 KFFKFF 2L Ultrasonic Jewelry Cleaner with Digital Timer 40kHz 304 Stainless Steel 110V dropped to $41.18 (was $75.00 per Walmart) — 45% OFF!
+🔥 STEAL ALERT 🤯 Tactics Collection Fanny Pack Scout Waist Crossbody Men and Women Belt Bag Navy dropped to $34.99 (was $56.00 per Walmart) — 37% OFF!
 
 Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram #dealreels #instareels
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd #reels #reelsinstagram #dealreels #instareels
 
 ---
 
@@ -140,11 +149,14 @@ Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-✅ PRICE CHECKED 🤯 Children s Packer Boot Chestnut Size - 12 dropped to $53.74 (was $89.99 per Walmart) — 40% OFF!
+📋 Walmart feed price — Pokemon 889984 9 x 10.5 x 4.5 in. Eevee Big Ears Backpack by Loungefly - Mini is $68.99.
 
-Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
+Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 21, 2026
+
+Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram #dealreels #instareels
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram
 
 ---
 
@@ -152,14 +164,14 @@ Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — 2026-27 Topps Flagship Basketball Trading Cards Value Box is $29.97.
+📋 Walmart feed price — Goodyear Wrangler Authority A/T 275/60R20 115S All-Terrain Tire is $186.00.
 
-Walmart feed price as of Dec 13, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 13, 2026 · checked Dec 20, 2026
+Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 21, 2026
 
 Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing #reels #reelsinstagram
 
 ---
 
@@ -167,11 +179,14 @@ Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-👀 Don't sleep on this 🤯 Pokemon 889984 9 x 10.5 x 4.5 in. Eevee Big Ears Backpack by Loungefly - Mini dropped to $68.99 (was $107.99 per Walmart) — 36% OFF!
+📋 Walmart feed price — Backyard Discovery Tucson Cedar Wooden Swing Set is $488.00.
 
-Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
+Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 21, 2026
+
+Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram #dealreels #instareels
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement #reels #reelsinstagram
 
 ---
 
@@ -179,8 +194,8 @@ Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-KFFKFF 2L Ultrasonic Jewelry Cleaner with Digital Timer 40kHz 304 Stainless Steel 110V — $41.18 (was $75.00 per Walmart), 45% off. It's #8 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #jewelry
+Tactics Collection Fanny Pack Scout Waist Crossbody Men and Women Belt Bag Navy — $34.99 (was $56.00 per Walmart), 37% off. It's #8 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
+#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #apparel
 
 ---
 
@@ -188,8 +203,12 @@ KFFKFF 2L Ultrasonic Jewelry Cleaner with Digital Timer 40kHz 304 Stainless Stee
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-Children s Packer Boot Chestnut Size - 12 — $53.74 (was $89.99 per Walmart), 40% off. It's #9 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #shoes
+📋 Walmart feed price — Pokemon 889984 9 x 10.5 x 4.5 in. Eevee Big Ears Backpack by Loungefly - Mini is $68.99.
+Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 21, 2026
+
+It's #9 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -197,12 +216,12 @@ Children s Packer Boot Chestnut Size - 12 — $53.74 (was $89.99 per Walmart), 4
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — 2026-27 Topps Flagship Basketball Trading Cards Value Box is $29.97.
-Walmart feed price as of Dec 13, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 13, 2026 · checked Dec 20, 2026
+📋 Walmart feed price — Goodyear Wrangler Authority A/T 275/60R20 115S All-Terrain Tire is $186.00.
+Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 21, 2026
 
 It's #10 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing
 
 ---
 
@@ -210,8 +229,12 @@ It's #10 on today's list → snagdaily.com/today (link in bio). Comment LINK for
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-Pokemon 889984 9 x 10.5 x 4.5 in. Eevee Big Ears Backpack by Loungefly - Mini — $68.99 (was $107.99 per Walmart), 36% off. It's #11 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
-#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #accessories
+📋 Walmart feed price — Backyard Discovery Tucson Cedar Wooden Swing Set is $488.00.
+Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 21, 2026
+
+It's #11 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
 
 ---
 
@@ -223,11 +246,11 @@ Pokemon 889984 9 x 10.5 x 4.5 in. Eevee Big Ears Backpack by Loungefly - Mini �
 
 Today's picks — swipe through, save for later 📌
 
-1. Chicken Toys for Coop Chicken Swing Set Chicken Coop Accesso — See today's price at Walmart.
-2. Good Ideas Impressions 50 Gal Corsican Rain Saver Barrel 2 S — See today's price at Walmart.
-3. Sennheiser AMBEO Soundbar Mini - Immersive 3D Audio for TV M — See today's price at Walmart.
-4. Azzaro Chrome Eau de Toilette Spray Cologne for Men 1.69 fl  — See today's price at Walmart.
-5. Hudson Baby Infant Girl Cotton Rich Newborn and Terry Socks  — See today's price at Walmart.
+1. (6 pack) Dr. Pol Incredi-Pol Favorites Chicken & Rice Canned — $19.98 (Walmart feed price, dated on the card)
+2. Sennheiser AMBEO Soundbar Mini - Immersive 3D Audio for TV M — $499.95 (Walmart feed price, dated on the card)
+3. Azzaro Chrome Eau de Toilette Spray Cologne for Men 1.69 fl  — See today's price at Walmart.
+4. Loloi Loren Collection LQ-03 Sand / Taupe Oriental Area Rug  — See today's price at Walmart.
+5. KFFKFF 2L Ultrasonic Jewelry Cleaner with Digital Timer 40kH — $41.18 (Walmart feed price, dated on the card)
 
 Every link → snagdaily.com/today (🔗 in bio) — numbers match the list.
 .
@@ -239,10 +262,10 @@ Every link → snagdaily.com/today (🔗 in bio) — numbers match the list.
 
 Today's Walmart picks. A price is shown only when it came from Walmart's feed, with the date on the card.
 
-1. Chicken Toys for Coop Chicken Swing Set Chic — see today's price at Walmart
-2. Good Ideas Impressions 50 Gal Corsican Rain  — see today's price at Walmart
-3. Sennheiser AMBEO Soundbar Mini - Immersive 3 — see today's price at Walmart
-4. Azzaro Chrome Eau de Toilette Spray Cologne  — see today's price at Walmart
+1. (6 pack) Dr. Pol Incredi-Pol Favorites Chick — $19.98 (feed price)
+2. Sennheiser AMBEO Soundbar Mini - Immersive 3 — $499.95 (feed price)
+3. Azzaro Chrome Eau de Toilette Spray Cologne  — see today's price at Walmart
+4. Loloi Loren Collection LQ-03 Sand / Taupe Or — see today's price at Walmart
 
 🔗 All of today's picks are in my bio → @snagdailydeals
 

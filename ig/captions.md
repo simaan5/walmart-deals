@@ -1,4 +1,4 @@
-# SnagDaily Instagram kit — Dec 22, 2026
+# SnagDaily Instagram kit — Dec 23, 2026
 
 ## POST 📌 — pinned1_post.png
 
@@ -39,7 +39,7 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 📋 Walmart feed price — Lenovo Legion Go S Touchscreen Gaming Handheld AMD Ryzen Z2 Go 32GB DDR5 RAM 1TB SSD - Glacier White is $999.00.
 
 Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 23, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #1 on today's list.
 .
@@ -51,10 +51,10 @@ Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — MOOG RK640293 Control Arm is $50.78.
+📋 Walmart feed price — Firestone FireHawk A/S UHP All Season 215/45R17 91V XL Passenger Tire is $100.08.
 
 Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 23, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #2 on today's list.
 .
@@ -69,7 +69,7 @@ Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
 📋 Walmart feed price — OUT! Disposable Male Dog Diapers - Med/Large - 96 Count is $26.84.
 
 Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 23, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #3 on today's list.
 .
@@ -81,14 +81,14 @@ Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Simple Living Vintage Cabinet is $93.33.
+📋 Walmart feed price — Azzaro Chrome Eau de Toilette Spray Cologne for Men 1.69 fl oz is $39.97.
 
 Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 23, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #4 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
 
 ---
 
@@ -99,7 +99,7 @@ Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
 📋 Walmart feed price — FitFlop Women s Retro-Q Casual Sneakers Lace-Up Medium Width is $52.99.
 
 Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 23, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #5 on today's list.
 .
@@ -111,10 +111,10 @@ Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — My Texas House Monroe 5-Drawer Dresser Brushed Oak Finish is $278.00.
+📋 Walmart feed price — SAFAVIEH Natural Fiber Sheryll Solid Braided Jute Area Rug Ivory 8 x 10 is $384.86.
 
-Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
+Walmart feed price as of Dec 20, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 20, 2026 · checked Dec 23, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #6 on today's list.
 .
@@ -129,7 +129,7 @@ Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
 📋 Walmart feed price — Set of 2 Hotel Quality Quilted Bed Pillows Goose-Down Alternative Medium Firm Diamond-Stitched for Stomach Side or Back Sleepers King White is $26.67.
 
 Walmart feed price as of Dec 20, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 20, 2026 · checked Dec 22, 2026
+Price source: Walmart feed, updated Dec 20, 2026 · checked Dec 23, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #7 on today's list.
 .
@@ -144,7 +144,7 @@ Price source: Walmart feed, updated Dec 20, 2026 · checked Dec 22, 2026
 📋 Walmart feed price — Nickelodeon Paw Patrol Unisex Child Smart Watch Headphone Set Silicone Strap Multicolor (PAW40090WM) is $49.99.
 
 Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 23, 2026
 
 Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
@@ -156,14 +156,14 @@ Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Teamson Kids Little Chef Cyprus Wooden Play Kitchen with 14-Piece Accessory Set is $102.99.
+📋 Walmart feed price — Furnibear 2-Person Hanging Porch Swing Wood Bench with Cushion Eucalyptus Wood Patio Swing Chair with Curved Back and Hemp Ropes 800 lbs Capacity Outdoor Natural is $172.99.
 
 Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 23, 2026
 
 Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts #reels #reelsinstagram
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement #reels #reelsinstagram
 
 ---
 
@@ -171,14 +171,14 @@ Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Everest Unisex 16-Inch Woodland Camo Round Duffel Camouflage is $17.04.
+📋 Walmart feed price — Teamson Kids Little Chef Cyprus Wooden Play Kitchen with 14-Piece Accessory Set is $102.99.
 
 Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 23, 2026
 
 Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts #reels #reelsinstagram
 
 ---
 
@@ -186,14 +186,14 @@ Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Laifen Swift Premium Hair Dryer 110 000 RPM Ionic Blow Dryer Bag & Attachments - White is $125.99.
+📋 Walmart feed price — Pokemon 889984 9 x 10.5 x 4.5 in. Eevee Big Ears Backpack by Loungefly - Mini is $68.99.
 
 Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 23, 2026
 
 Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds #reels #reelsinstagram
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram
 
 ---
 
@@ -203,7 +203,7 @@ Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagda
 
 📋 Walmart feed price — Nickelodeon Paw Patrol Unisex Child Smart Watch Headphone Set Silicone Strap Multicolor (PAW40090WM) is $49.99.
 Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 23, 2026
 
 It's #8 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
 #walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
@@ -214,12 +214,12 @@ It's #8 on today's list → snagdaily.com/today (link in bio). Comment LINK for 
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Teamson Kids Little Chef Cyprus Wooden Play Kitchen with 14-Piece Accessory Set is $102.99.
+📋 Walmart feed price — Furnibear 2-Person Hanging Porch Swing Wood Bench with Cushion Eucalyptus Wood Patio Swing Chair with Curved Back and Hemp Ropes 800 lbs Capacity Outdoor Natural is $172.99.
 Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 23, 2026
 
 It's #9 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
 
 ---
 
@@ -227,12 +227,12 @@ It's #9 on today's list → snagdaily.com/today (link in bio). Comment LINK for 
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Everest Unisex 16-Inch Woodland Camo Round Duffel Camouflage is $17.04.
+📋 Walmart feed price — Teamson Kids Little Chef Cyprus Wooden Play Kitchen with 14-Piece Accessory Set is $102.99.
 Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 23, 2026
 
 It's #10 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
 
 ---
 
@@ -240,12 +240,12 @@ It's #10 on today's list → snagdaily.com/today (link in bio). Comment LINK for
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Laifen Swift Premium Hair Dryer 110 000 RPM Ionic Blow Dryer Bag & Attachments - White is $125.99.
+📋 Walmart feed price — Pokemon 889984 9 x 10.5 x 4.5 in. Eevee Big Ears Backpack by Loungefly - Mini is $68.99.
 Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 22, 2026
+Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 23, 2026
 
 It's #11 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -258,9 +258,9 @@ It's #11 on today's list → snagdaily.com/today (link in bio). Comment LINK for
 Today's picks — swipe through, save for later 📌
 
 1. Lenovo Legion Go S Touchscreen Gaming Handheld AMD Ryzen Z2  — $999.00 (Walmart feed price, dated on the card)
-2. MOOG RK640293 Control Arm — $50.78 (Walmart feed price, dated on the card)
+2. Firestone FireHawk A/S UHP All Season 215/45R17 91V XL Passe — $100.08 (Walmart feed price, dated on the card)
 3. OUT! Disposable Male Dog Diapers - Med/Large - 96 Count — $26.84 (Walmart feed price, dated on the card)
-4. Simple Living Vintage Cabinet — $93.33 (Walmart feed price, dated on the card)
+4. Azzaro Chrome Eau de Toilette Spray Cologne for Men 1.69 fl  — $39.97 (Walmart feed price, dated on the card)
 5. FitFlop Women s Retro-Q Casual Sneakers Lace-Up Medium Width — $52.99 (Walmart feed price, dated on the card)
 
 Every link → snagdaily.com/today (🔗 in bio) — numbers match the list.
@@ -274,9 +274,9 @@ Every link → snagdaily.com/today (🔗 in bio) — numbers match the list.
 Today's Walmart picks. A price is shown only when it came from Walmart's feed, with the date on the card.
 
 1. Lenovo Legion Go S Touchscreen Gaming Handhe — $999.00 (feed price)
-2. MOOG RK640293 Control Arm — $50.78 (feed price)
+2. Firestone FireHawk A/S UHP All Season 215/45 — $100.08 (feed price)
 3. OUT! Disposable Male Dog Diapers - Med/Large — $26.84 (feed price)
-4. Simple Living Vintage Cabinet — $93.33 (feed price)
+4. Azzaro Chrome Eau de Toilette Spray Cologne  — $39.97 (feed price)
 
 🔗 All of today's picks are in my bio → @snagdailydeals
 

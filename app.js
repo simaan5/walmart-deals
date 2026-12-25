@@ -82,7 +82,7 @@
   var qv=$('#qv');
   function fillQv(card){
     var d=card.dataset, img=$('#qvImg'), ph=$('#qvPh');
-    if(d.i){img.src=d.i; img.alt=d.t; img.hidden=false; ph.hidden=true;} else {img.hidden=true; ph.hidden=false; ph.textContent=d.t;}
+    if(d.i){img.onload=function(){if(img.naturalWidth){img.width=img.naturalWidth; img.height=img.naturalHeight;}}; img.src=d.i; img.alt=d.t; img.hidden=false; ph.hidden=true;} else {img.hidden=true; ph.hidden=false; ph.textContent=d.t;}
     $('#qvT').textContent=d.t;
     $('#qvStore').textContent=d.s;
     var pr=$('#qvPrice'); pr.innerHTML='';

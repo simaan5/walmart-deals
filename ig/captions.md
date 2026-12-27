@@ -1,4 +1,4 @@
-# SnagDaily Instagram kit — Dec 26, 2026
+# SnagDaily Instagram kit — Dec 27, 2026
 
 ## POST 📌 — pinned1_post.png
 
@@ -36,14 +36,14 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Dayco 89698 Belt Tensioner Assembly Fits select: 2011-2014 FORD F150 is $75.64.
+📋 Walmart feed price — U.S. Polo Assn. Men s Acrylic Knit Ribbed Cuff Beanie & Scarf Heather DHM Embroidered Logo is $9.66.
 
-Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
+Walmart feed price as of Dec 20, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 20, 2026 · checked Dec 27, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #1 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
 
 ---
 
@@ -51,14 +51,11 @@ Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Azzaro Chrome Eau de Toilette Spray Cologne for Men 1.69 fl oz is $39.97.
+✅ Price-checked find — Oral-B Rechargeable Electric Toothbrush NFL Carolina Panthers Edition iO2 3 Cleaning Modes Automatic Pressure Sensor to Protect Gums is just $29.97 (was $59.97 per Walmart)! That's 50% OFF — you save $30.00. 💰
 
-Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
-
-🔗 Link in bio → snagdaily.com/today — it's #2 on today's list.
+🔗 Link in bio → snagdaily.com/today — it's #2 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #beautydeals #selfcare #beautyfinds
 
 ---
 
@@ -66,14 +63,13 @@ Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — SinCiDo Electric Fireplace TV Stand for 65 Inch TVs Farmhouse LED Entertainment Center w/7 Colors Changing and Adjustable Shelves is $269.99.
+👀 Worth a look — FitFlop Women s Retro-Q Casual Sneakers Lace-Up Medium Width
 
-Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
+See today's price at Walmart.
 
 🔗 Link in bio → snagdaily.com/today — it's #3 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -81,14 +77,13 @@ Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Alienware Aurora 16 WQXGA 120Hz Gaming Laptop Intel Core 7-240H NVIDIA RTX 5050 16GB RAM 512GB SSD Windows 11 Blue AC16250 is $1,099.00.
+👀 Worth a look — SinCiDo Electric Fireplace TV Stand for 65 Inch TVs Farmhouse LED Entertainment Center w/7 Colors Changing and Adjustable Shelves
 
-Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
+See today's price at Walmart.
 
 🔗 Link in bio → snagdaily.com/today — it's #4 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
 
 ---
 
@@ -96,14 +91,11 @@ Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Advantage Flea and Tick Treatment Spray for Cats 8 oz is $14.97.
+💸 Deal of the day — Furnibear 2-Person Hanging Porch Swing Wood Bench with Cushion Eucalyptus Wood Patio Swing Chair with Curved Back and Hemp Ropes 800 lbs Capacity Outdoor Natural is just $172.99 (was $310.99 per Walmart)! That's 44% OFF — you save $138.00. 💰
 
-Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
-
-🔗 Link in bio → snagdaily.com/today — it's #5 on today's list.
+🔗 Link in bio → snagdaily.com/today — it's #5 on today's list. Prices verified at post time and can change fast!
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #petdeals #petsofinstagram #petlovers
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
 
 ---
 
@@ -111,14 +103,13 @@ Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Teamson Kids Little Chef Cyprus Wooden Play Kitchen with 14-Piece Accessory Set is $102.99.
+👀 Worth a look — Advantage Flea and Tick Treatment Spray for Cats 8 oz
 
-Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
+See today's price at Walmart.
 
 🔗 Link in bio → snagdaily.com/today — it's #6 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #petdeals #petsofinstagram #petlovers
 
 ---
 
@@ -126,14 +117,13 @@ Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — EcoFlow RIVER 3 Plus 270 Portable Power Station 600W Continuous Output LiFePO4 Battery 1-Hour AC Charging is $239.00.
+👀 Worth a look — GBC Dirt Commander 27X11.00-14 D/8PLY
 
-Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
+See today's price at Walmart.
 
 🔗 Link in bio → snagdaily.com/today — it's #7 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing
 
 ---
 
@@ -141,14 +131,13 @@ Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — 2026-27 Topps Flagship Basketball Trading Cards Value Box is $29.97.
+👀 Worth a look — Franklin Sports MLB Kids Backyard Baseball Stadium - Kids Plastic Set - Walls Bat Balls + Bases
 
-Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
+See today's price at Walmart.
 
 Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts #reels #reelsinstagram
 
 ---
 
@@ -156,14 +145,13 @@ Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Logo Brands NCAA Georgia Bulldogs Elite Folding Camping Chair is $34.98.
+👀 Worth a look — Pokemon 889984 9 x 10.5 x 4.5 in. Eevee Big Ears Backpack by Loungefly - Mini
 
-Walmart feed price as of Dec 20, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 20, 2026 · checked Dec 26, 2026
+See today's price at Walmart.
 
 Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd #reels #reelsinstagram
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram
 
 ---
 
@@ -171,14 +159,13 @@ Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Pokemon 889984 9 x 10.5 x 4.5 in. Eevee Big Ears Backpack by Loungefly - Mini is $68.99.
+👀 Worth a look — Sonos Ace Wireless Noise Canceling Over Ear Headphones with Bluetooth Black
 
-Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
+See today's price at Walmart.
 
 Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds #reels #reelsinstagram
 
 ---
 
@@ -186,14 +173,11 @@ Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Hudson Baby Infant and Toddler Girl Cozy Fleece Booties Modern Unicorn 2 Toddler is $11.99.
+👀 Don't sleep on this 🤯 Pokémon TCG: Scarlet & Violet 10.5 Unova Heavy Hitters Premium Collection dropped to $79.97 (was $119.88 per Walmart) — 33% OFF!
 
-Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
-
-Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
+Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagdailydeals). 💬 Or comment LINK and we'll DM it to you. New deals every day!
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram
+#walmartdeals #dealsoftheday #snagdaily #savingmoney #deals #dealalert #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram #dealreels #instareels
 
 ---
 
@@ -201,12 +185,11 @@ Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — 2026-27 Topps Flagship Basketball Trading Cards Value Box is $29.97.
-Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
+👀 Worth a look — Franklin Sports MLB Kids Backyard Baseball Stadium - Kids Plastic Set - Walls Bat Balls + Bases
+See today's price at Walmart.
 
 It's #8 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
 
 ---
 
@@ -214,12 +197,11 @@ It's #8 on today's list → snagdaily.com/today (link in bio). Comment LINK for 
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Logo Brands NCAA Georgia Bulldogs Elite Folding Camping Chair is $34.98.
-Walmart feed price as of Dec 20, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 20, 2026 · checked Dec 26, 2026
+👀 Worth a look — Pokemon 889984 9 x 10.5 x 4.5 in. Eevee Big Ears Backpack by Loungefly - Mini
+See today's price at Walmart.
 
 It's #9 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -227,12 +209,11 @@ It's #9 on today's list → snagdaily.com/today (link in bio). Comment LINK for 
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Pokemon 889984 9 x 10.5 x 4.5 in. Eevee Big Ears Backpack by Loungefly - Mini is $68.99.
-Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
+👀 Worth a look — Sonos Ace Wireless Noise Canceling Over Ear Headphones with Bluetooth Black
+See today's price at Walmart.
 
 It's #10 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds
 
 ---
 
@@ -240,12 +221,8 @@ It's #10 on today's list → snagdaily.com/today (link in bio). Comment LINK for
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Hudson Baby Infant and Toddler Girl Cozy Fleece Booties Modern Unicorn 2 Toddler is $11.99.
-Walmart feed price as of Dec 19, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 19, 2026 · checked Dec 26, 2026
-
-It's #11 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
+Pokémon TCG: Scarlet & Violet 10.5 Unova Heavy Hitters Premium Collection — $79.97 (was $119.88 per Walmart), 33% off. It's #11 on today's list → snagdaily.com/today (link in bio). 💬 Comment LINK for the direct link!
+#walmartfinds #walmartdeals #dealtok #walmartclearance #bargainhunter #deals #other
 
 ---
 
@@ -257,15 +234,15 @@ It's #11 on today's list → snagdaily.com/today (link in bio). Comment LINK for
 
 Today's picks — swipe through, save for later 📌
 
-1. Dayco 89698 Belt Tensioner Assembly Fits select: 2011-2014 F — $75.64 (Walmart feed price, dated on the card)
-2. Azzaro Chrome Eau de Toilette Spray Cologne for Men 1.69 fl  — $39.97 (Walmart feed price, dated on the card)
-3. SinCiDo Electric Fireplace TV Stand for 65 Inch TVs Farmhous — $269.99 (Walmart feed price, dated on the card)
-4. Alienware Aurora 16 WQXGA 120Hz Gaming Laptop Intel Core 7-2 — $1,099.00 (Walmart feed price, dated on the card)
-5. Advantage Flea and Tick Treatment Spray for Cats 8 oz — $14.97 (Walmart feed price, dated on the card)
+1. U.S. Polo Assn. Men s Acrylic Knit Ribbed Cuff Beanie & Scar — $9.66 (Walmart feed price, dated on the card)
+2. Oral-B Rechargeable Electric Toothbrush NFL Carolina Panther — See today's price at Walmart.
+3. FitFlop Women s Retro-Q Casual Sneakers Lace-Up Medium Width — See today's price at Walmart.
+4. SinCiDo Electric Fireplace TV Stand for 65 Inch TVs Farmhous — See today's price at Walmart.
+5. Furnibear 2-Person Hanging Porch Swing Wood Bench with Cushi — See today's price at Walmart.
 
 Every link → snagdaily.com/today (🔗 in bio) — numbers match the list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
 
 ---
 
@@ -273,10 +250,10 @@ Every link → snagdaily.com/today (🔗 in bio) — numbers match the list.
 
 Today's Walmart picks. A price is shown only when it came from Walmart's feed, with the date on the card.
 
-1. Dayco 89698 Belt Tensioner Assembly Fits sel — $75.64 (feed price)
-2. Azzaro Chrome Eau de Toilette Spray Cologne  — $39.97 (feed price)
-3. SinCiDo Electric Fireplace TV Stand for 65 I — $269.99 (feed price)
-4. Alienware Aurora 16 WQXGA 120Hz Gaming Lapto — $1,099.00 (feed price)
+1. U.S. Polo Assn. Men s Acrylic Knit Ribbed Cu — $9.66 (feed price)
+2. Oral-B Rechargeable Electric Toothbrush NFL  — see today's price at Walmart
+3. FitFlop Women s Retro-Q Casual Sneakers Lace — see today's price at Walmart
+4. SinCiDo Electric Fireplace TV Stand for 65 I — see today's price at Walmart
 
 🔗 All of today's picks are in my bio → @snagdailydeals
 

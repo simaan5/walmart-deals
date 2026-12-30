@@ -1,4 +1,4 @@
-# SnagDaily Instagram kit — Dec 29, 2026
+# SnagDaily Instagram kit — Dec 30, 2026
 
 ## POST 📌 — pinned1_post.png
 
@@ -36,14 +36,14 @@ Checked Oct 28, 2026 — limited-time deals; availability changes fast.
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Sennheiser AMBEO Soundbar Mini - Immersive 3D Audio for TV Movies and Music - Compact Device with Powerful Adaptive Features Multiple Connectivity and Intuitive Usage is $499.95.
+📋 Walmart feed price — Little Tikes Learn & Play Learning Lane Activity Walker Sounds Toy Gift Babies Infants Toddlers 9+ Months is $26.65.
 
-Walmart feed price as of Dec 27, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 27, 2026 · checked Dec 29, 2026
+Walmart feed price as of Dec 26, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 30, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #1 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
 
 ---
 
@@ -54,7 +54,7 @@ Price source: Walmart feed, updated Dec 27, 2026 · checked Dec 29, 2026
 📋 Walmart feed price — Azzaro Chrome Eau de Toilette Spray Cologne for Men 1.69 fl oz is $39.97.
 
 Walmart feed price as of Dec 26, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 29, 2026
+Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 30, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #2 on today's list.
 .
@@ -66,14 +66,14 @@ Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 29, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Madden NYC Women s Slip-On Ballet Flats is $16.00.
+📋 Walmart feed price — PetSafe Wireless Fence Pet Containment System for Dogs +8 lb. Covers up to 1/2 Acre is $172.89.
 
-Walmart feed price as of Dec 27, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 27, 2026 · checked Dec 29, 2026
+Walmart feed price as of Dec 26, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 30, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #3 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #petdeals #petsofinstagram #petlovers
 
 ---
 
@@ -81,14 +81,14 @@ Price source: Walmart feed, updated Dec 27, 2026 · checked Dec 29, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — PetSafe Wireless Fence Pet Containment System for Dogs +8 lb. Covers up to 1/2 Acre is $172.89.
+📋 Walmart feed price — FitFlop Women s Mary Jane Flats Delicato Wave-Edge Canvas Medium Width is $59.99.
 
 Walmart feed price as of Dec 26, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 29, 2026
+Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 30, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #4 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #petdeals #petsofinstagram #petlovers
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -96,14 +96,14 @@ Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 29, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Enginetech S39116-030 Engine Premium Piston Ring Complete Set is $61.68.
+📋 Walmart feed price — Signature Design by Ashley Cariton Sofa Console Table Grayish Brown is $175.94.
 
-Walmart feed price as of Dec 27, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 27, 2026 · checked Dec 29, 2026
+Walmart feed price as of Dec 26, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 30, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #5 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
 
 ---
 
@@ -111,14 +111,14 @@ Price source: Walmart feed, updated Dec 27, 2026 · checked Dec 29, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Signature Design by Ashley Cariton Sofa Console Table Grayish Brown is $175.94.
+📋 Walmart feed price — Furnibear 2-Person Hanging Porch Swing Wood Bench with Cushion Eucalyptus Wood Patio Swing Chair with Curved Back and Hemp Ropes 800 lbs Capacity Outdoor Natural is $172.99.
 
 Walmart feed price as of Dec 26, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 29, 2026
+Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 30, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #6 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #homefinds #homedeals #cleantok
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
 
 ---
 
@@ -126,14 +126,14 @@ Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 29, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Olivia s Little World Twinkle Stars Princess Wooden Closet with Hangers for 18 Dolls is $39.23.
+📋 Walmart feed price — Franklin Sports MLB XT Adjustable Youth Batting Tee Set 23-33 in with Bat & Ball is $17.00.
 
-Walmart feed price as of Dec 26, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 29, 2026
+Walmart feed price as of Dec 27, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 27, 2026 · checked Dec 30, 2026
 
 🔗 Link in bio → snagdaily.com/today — it's #7 on today's list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
 
 ---
 
@@ -141,14 +141,14 @@ Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 29, 2026
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Mainstays Dashwood 4-Piece Outdoor Conversation Set Seats 4 Beige is $197.00.
+📋 Walmart feed price — Justice Girls The Grinch Faux Fur Mini Backpack Green is $14.08.
 
 Walmart feed price as of Dec 26, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 29, 2026
+Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 30, 2026
 
 Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement #reels #reelsinstagram
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram
 
 ---
 
@@ -156,14 +156,14 @@ Save this 📌 — it's #8 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Island Bath and Body Pikake Jasmine Perfume 1.6 fl oz is $19.98.
+📋 Walmart feed price — BlackHawk BFL56 11R22.5 146/143L H Commercial Tire is $337.06.
 
 Walmart feed price as of Dec 27, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 27, 2026 · checked Dec 29, 2026
+Price source: Walmart feed, updated Dec 27, 2026 · checked Dec 30, 2026
 
 Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd #reels #reelsinstagram
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing #reels #reelsinstagram
 
 ---
 
@@ -171,14 +171,14 @@ Save this 📌 — it's #9 at snagdaily.com/today (🔗 link in bio → @snagdai
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Justice Girls Faux Fur Rucksack Backpack Leopard Print is $13.49.
+📋 Walmart feed price — Beats Studio Pro Wireless Headphones - White & Black is $199.00.
 
-Walmart feed price as of Dec 26, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 29, 2026
+Walmart feed price as of Dec 27, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 27, 2026 · checked Dec 30, 2026
 
 Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #reels #reelsinstagram
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds #reels #reelsinstagram
 
 ---
 
@@ -186,10 +186,10 @@ Save this 📌 — it's #10 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — I earn a commission on qualifying purchases (no extra cost to you).
 
-📋 Walmart feed price — Pokémon TCG: Mega Evolution Delta Reign Booster Bundle is $34.97.
+📋 Walmart feed price — Pokémon TCG: Scarlet & Violet 10.5 Unova Heavy Hitters Premium Collection is $79.97.
 
 Walmart feed price as of Dec 26, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 29, 2026
+Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 30, 2026
 
 Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagdailydeals).
 .
@@ -201,12 +201,12 @@ Save this 📌 — it's #11 at snagdaily.com/today (🔗 link in bio → @snagda
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Mainstays Dashwood 4-Piece Outdoor Conversation Set Seats 4 Beige is $197.00.
+📋 Walmart feed price — Justice Girls The Grinch Faux Fur Mini Backpack Green is $14.08.
 Walmart feed price as of Dec 26, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 29, 2026
+Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 30, 2026
 
 It's #8 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #diy #toolsofthetrade #homeimprovement
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
 
 ---
 
@@ -214,12 +214,12 @@ It's #8 on today's list → snagdaily.com/today (link in bio). Comment LINK for 
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Island Bath and Body Pikake Jasmine Perfume 1.6 fl oz is $19.98.
+📋 Walmart feed price — BlackHawk BFL56 11R22.5 146/143L H Commercial Tire is $337.06.
 Walmart feed price as of Dec 27, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 27, 2026 · checked Dec 29, 2026
+Price source: Walmart feed, updated Dec 27, 2026 · checked Dec 30, 2026
 
 It's #9 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #fashiondeals #styledeals #ootd
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #carcare #autodeals #cardetailing
 
 ---
 
@@ -227,12 +227,12 @@ It's #9 on today's list → snagdaily.com/today (link in bio). Comment LINK for 
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Justice Girls Faux Fur Rucksack Backpack Leopard Print is $13.49.
-Walmart feed price as of Dec 26, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 29, 2026
+📋 Walmart feed price — Beats Studio Pro Wireless Headphones - White & Black is $199.00.
+Walmart feed price as of Dec 27, 2026 — may have changed, check current price at Walmart.
+Price source: Walmart feed, updated Dec 27, 2026 · checked Dec 30, 2026
 
 It's #10 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds
 
 ---
 
@@ -240,9 +240,9 @@ It's #10 on today's list → snagdaily.com/today (link in bio). Comment LINK for
 
 #ad #WalmartPartner — commissions earned on purchases.
 
-📋 Walmart feed price — Pokémon TCG: Mega Evolution Delta Reign Booster Bundle is $34.97.
+📋 Walmart feed price — Pokémon TCG: Scarlet & Violet 10.5 Unova Heavy Hitters Premium Collection is $79.97.
 Walmart feed price as of Dec 26, 2026 — may have changed, check current price at Walmart.
-Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 29, 2026
+Price source: Walmart feed, updated Dec 26, 2026 · checked Dec 30, 2026
 
 It's #11 on today's list → snagdaily.com/today (link in bio). Comment LINK for the direct link.
 #walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder
@@ -257,15 +257,15 @@ It's #11 on today's list → snagdaily.com/today (link in bio). Comment LINK for
 
 Today's picks — swipe through, save for later 📌
 
-1. Sennheiser AMBEO Soundbar Mini - Immersive 3D Audio for TV M — $499.95 (Walmart feed price, dated on the card)
+1. Little Tikes Learn & Play Learning Lane Activity Walker Soun — $26.65 (Walmart feed price, dated on the card)
 2. Azzaro Chrome Eau de Toilette Spray Cologne for Men 1.69 fl  — $39.97 (Walmart feed price, dated on the card)
-3. Madden NYC Women s Slip-On Ballet Flats — $16.00 (Walmart feed price, dated on the card)
-4. PetSafe Wireless Fence Pet Containment System for Dogs +8 lb — $172.89 (Walmart feed price, dated on the card)
-5. Enginetech S39116-030 Engine Premium Piston Ring Complete Se — $61.68 (Walmart feed price, dated on the card)
+3. PetSafe Wireless Fence Pet Containment System for Dogs +8 lb — $172.89 (Walmart feed price, dated on the card)
+4. FitFlop Women s Mary Jane Flats Delicato Wave-Edge Canvas Me — $59.99 (Walmart feed price, dated on the card)
+5. Signature Design by Ashley Cariton Sofa Console Table Grayis — $175.94 (Walmart feed price, dated on the card)
 
 Every link → snagdaily.com/today (🔗 in bio) — numbers match the list.
 .
-#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #techdeals #gadgets #techfinds
+#walmartdeals #snagdaily #savingmoney #deals #couponcommunity #budgetfinds #frugalliving #dealfinder #toydeals #giftsforkids #kidsgifts
 
 ---
 
@@ -273,10 +273,10 @@ Every link → snagdaily.com/today (🔗 in bio) — numbers match the list.
 
 Today's Walmart picks. A price is shown only when it came from Walmart's feed, with the date on the card.
 
-1. Sennheiser AMBEO Soundbar Mini - Immersive 3 — $499.95 (feed price)
+1. Little Tikes Learn & Play Learning Lane Acti — $26.65 (feed price)
 2. Azzaro Chrome Eau de Toilette Spray Cologne  — $39.97 (feed price)
-3. Madden NYC Women s Slip-On Ballet Flats — $16.00 (feed price)
-4. PetSafe Wireless Fence Pet Containment Syste — $172.89 (feed price)
+3. PetSafe Wireless Fence Pet Containment Syste — $172.89 (feed price)
+4. FitFlop Women s Mary Jane Flats Delicato Wav — $59.99 (feed price)
 
 🔗 All of today's picks are in my bio → @snagdailydeals
 
